@@ -1,12 +1,12 @@
 ----
 # ruTorrent WebUI
 ----
-  * [О ruTorrent](Main.ru)
+  * [О ruTorrent](Home.ru)
   * Загрузка
     * [Загрузка с SVN](GetFromSVN.ru)
     * [Загрузка архива](http://code.google.com/p/rutorrent/downloads/list)
   * Установка и настройка
-    * [rTorrent](http://ru.wikibooks.org/wiki/RTorrent.ru)
+    * [rTorrent](http://ru.wikibooks.org/wiki/RTorrent)
     * [Веб-серверы](WebSERVER.ru)
         * [Apache](WebSERVER#Apache_Specific_SCGI_Config.ru)
         * [Lighttpd](WebSERVER#Lighttpd_Specific_SCGI_Config.ru)
