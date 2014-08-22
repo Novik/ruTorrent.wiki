@@ -24,7 +24,7 @@ The original version of ruTorrent was based on an older version of µTorrent Web
 
 ## Setup and Configuration 
 
-For detailed setup and configuration information, see [Installation] [Web Server Setup](WebSERVER) and [Config].  Any questions should be asked in the [support forums](http://forums.rutorrent.org). If you have an issue or a bug, [open a ticket](http://code.google.com/p/rutorrent/issues/entry).
+For detailed setup and configuration information, see [Installation](Installation) [Web Server Setup](WebSERVER) and [Config](Config).  Any questions should be asked in the [support forums](http://forums.rutorrent.org). If you have an issue or a bug, [open a ticket](http://code.google.com/p/rutorrent/issues/entry).
 
 ## Not implemented
 
