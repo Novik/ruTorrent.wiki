@@ -1,6 +1,3 @@
-----
-# ruTorrent WebUI
-----
   * [О ruTorrent](Home.ru)
   * Загрузка
     * [Загрузка с SVN](GetFromSVN.ru)
@@ -8,10 +5,10 @@
   * Установка и настройка
     * [rTorrent](http://ru.wikibooks.org/wiki/RTorrent)
     * [Веб-серверы](WebSERVER.ru)
-        * [Apache](WebSERVER#Apache_Specific_SCGI_Config.ru)
-        * [Lighttpd](WebSERVER#Lighttpd_Specific_SCGI_Config.ru)
-        * [Cherokee](WebSERVER#Cherokee_Specific_SCGI_Config.ru)
-        * [Nginx](WebSERVER#Nginx_SCGI_notes.ru)
+        * [Apache](WebSERVER.ru#apache)
+        * [Lighttpd](WebSERVER.ru#lighttpd)
+        * [Cherokee](WebSERVER.ru#cherokee)
+        * [Nginx](WebSERVER.ru#nginx)
     * [ruTorrent](Config.ru)
   * [Плагины](Plugins.ru)
     * Текущие

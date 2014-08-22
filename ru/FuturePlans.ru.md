@@ -1,9 +1,5 @@
-----
-=Планы на будущее=
-----
+#Планы на будущее
 
-<wiki:TOC />
-
-== Description ==
+## Description
 
 *Under construction*

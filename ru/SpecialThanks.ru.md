@@ -1,26 +1,24 @@
-﻿----
-= Благодарности =
-----
+﻿# Благодарности
 
-Это просто страничка с благодарностями людям, которые помогали (и помогают) развивать проект. Порядок следования ников произвольный. Заранее приношу свои извинения, если кого-то забыл, или переврал ники/имена - за исправлениями просьба обращаться в [http://code.google.com/p/rutorrent/issues/list issues проекта].
+Это просто страничка с благодарностями людям, которые помогали (и помогают) развивать проект. Порядок следования ников произвольный. Заранее приношу свои извинения, если кого-то забыл, или переврал ники/имена - за исправлениями просьба обращаться в [issues проекта](https://github.com/Novik/ruTorrent/issues).
 
-== dmrom ==
+## dmrom
  
 за разработку плагинов
 
- * [Plugin_getdir _getdir]
- * [PluginAutotools AutoTools]
- * [PluginDataDir datadir]
- * [PluginErasedata Erasedata]
+ * [_getdir](Plugin_getdir.ru)
+ * [AutoTools](PluginAutotools.ru)
+ * [datadir](PluginDataDir.ru)
+ * [Erasedata](PluginErasedata.ru)
 
-== Zoltan Csala ==
+## Zoltan Csala
 
 за разработку плагинов
 
- * [PluginChunks Chunks]
- * [PluginGeoIP GeoIP]
+ * [Chunks](PluginChunks.ru)
+ * [GeoIP](PluginGeoIP.ru)
 
-== Переводчикам ==
+## Переводчикам 
 
  * Blueeyes - за китайскую локализацию UI (Chinese Traditional).
  * Nicobubulle - за французскую локализацию UI.
@@ -31,7 +29,7 @@
  * Cichon Marcin - за правки в польской локализации UI.
  * shasvirnus - за перевод вики на английский язык.
 
-== Прочее ==
+## Прочее
 
  * Theduckster  - за разработку logo ruTorrent.
  * Safar - за оплату доменного имени rutorrent.org. 
