@@ -1,6 +1,6 @@
 # Plugin Throttle
 
-## Description ==
+## Description
 
 In rtorrent version 0.8.5 and later it is possible to set limits of speed for groups of torrents.
 Throttle plug-in gives a convenient control over this possibility.
