@@ -6,13 +6,8 @@ How to configure rutorrent, and what each option is for.
 
 ## Basics
 
-Since 3.0, ruTorrent keeps all config info for the webui (excluding plugins) in the `conf/` directory
-
-(for example, if you installed rutorrent to `/var/www/ruTorrent` the config files would be in
-
-```
-/var/www/ruTorrent/conf
-```
+Since 3.0, ruTorrent keeps all config info for the webui (excluding plugins) in the `conf/` directory. For example, if you installed rutorrent to `/var/www/ruTorrent` the config files would be in
+`/var/www/ruTorrent/conf`.
 
 The base install comes with 3 config files:
 
@@ -46,7 +41,7 @@ then edit the `conf.php` file with the user specific settings.
 
 ### config.php
 
-This file is the probably the most important config file in the rutorrent base install.  It controls many options.  By default, it looks like this:
+This file is the probably the most important config file in the rutorrent base install. It controls many options. By default, it looks like this:
 
 
 ```
@@ -135,10 +130,7 @@ If this is false, some diagnostics (permission checking, for example) will be sk
 
  * `$log_file = '/tmp/errors.log';`
 
-Log file path for some errors messages etc. (if you wish to disable this, simply change it to 
-```
-$log_file = '';
-```
+Log file path for some errors messages etc. if you wish to disable this, simply change it to `$log_file = '';`.
 
  * `$saveUploadedTorrents = true;`
 

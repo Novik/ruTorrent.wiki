@@ -9,14 +9,14 @@ The original version of ruTorrent was based on an older version of µTorrent Web
 ## Requirements
 
  *  [rtorrent](http://rakshasa.github.io/rtorrent) 0.8.2 or later, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rTorrent official site](http://rakshasa.github.io/rtorrent).
- * Web-server with [5.0](php)(http://php.net/) 
+ * Web-server with [5.0 php](http://php.net/) 
  * Browser as a local client: 
    * IE 7.0 - 11.0, Firefox 2.x - 31.x - for optimal compatibility.
    * IE 6.0 - not supported.
    * Konqueror 3.5.9 - OK, except charts on tabs Speed and Traffic. 
    * Opera 9.x/10.x - works fine. 
    * Safari 3.x - works, but pictures may not be displayed when https-protocol is used. Probably this is a browser issue. Try to adjust a server not to make keep-alive connections.
-   * Google Chrome 4.1.249.1045 - the same as Safari. (some users have reported issues with reloading in chrome, see issue #243).
+   * Google Chrome 4.1.249.1045 - the same as Safari.
 
  Other browsers have not been tested yet.
 
@@ -39,7 +39,7 @@ For detailed setup and configuration information, see [Installation](Installatio
 
 ## Browsers specialties
  
- * For proper page rendering of the context menus, make sure javascript is enabled in [Firefox](http://www.mozilla.com/en-US/firefox/firefox.html) and [Opera](http://www.opera.com/)
+ * For proper page rendering of the context menus, make sure javascript is enabled in [Firefox](http://www.mozilla.com/en-US/firefox/firefox.html) and [Opera](http://www.opera.com/).
  * F1 shows included hot-keys.  This works flawlessly only in Firefox.
  * Some Browser Add-ons cause problems.
   
