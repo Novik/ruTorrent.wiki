@@ -1,9 +1,7 @@
   * [О ruTorrent](Home.ru)
-  * Загрузка
-    * [Загрузка с SVN](GetFromSVN.ru)
-    * [Загрузка архива](http://code.google.com/p/rutorrent/downloads/list)
+  * [Загрузка](Downloading.ru)
   * Установка и настройка
-    * [rTorrent](http://ru.wikibooks.org/wiki/RTorrent)
+    * [rtorrent](http://ru.wikibooks.org/wiki/RTorrent)
     * [Веб-серверы](WebSERVER.ru)
         * [Apache](WebSERVER.ru#apache)
         * [Lighttpd](WebSERVER.ru#lighttpd)

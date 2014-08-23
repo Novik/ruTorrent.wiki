@@ -1,20 +1,18 @@
-----
-=Plugin Screenshots=
-----
+# Plugin Screenshots
 
-== Описание ==
+## Описание
 
 Плагин добавляет в контекстное меню файлов закачки пункт "Скриншоты": 
 
-[http://rutorrent.googlecode.com/svn/wiki/ru/images/PluginScreenshots/menu.png]
+![](ru/images/PluginScreenshots/menu.png)
 
 Воспользовавшись данным пунктом Вы можете быстро посмотреть нарезку скриншотов для выбранного видео файла:
 
-[http://rutorrent.googlecode.com/svn/wiki/ru/images/PluginScreenshots/results.png]
+![](ru/images/PluginScreenshots/results.png)
 
 После установки плагина в настройках ruTorrent появляется соответствующий раздел: 
 
-[http://rutorrent.googlecode.com/svn/wiki/ru/images/PluginScreenshots/settings.png]
+![](ru/images/PluginScreenshots/settings.png)
 
 Здесь:
  * <b>Ширина фрейма</b> - если выставлена соотв. галка, то будут нарезаться скриншоты указаной ширины. В противном случае будет использована оригинальная размерность.
@@ -24,9 +22,9 @@
  * <b>Интервал показа,с</b> - задержка при использовании показа слайдов.
  * <b>Формат</b> - в каком формате делать скриншоты. На настоящий момент доступно два формата - PNG и JPEG.
 
-== Дополнительная настройка плагина ==
+## Дополнительная настройка плагина
 
-Производится в файле plugins/screenshots/conf.php. 
+Производится в файле `plugins/screenshots/conf.php`.
 
  * `$pathToExternals['ffmpeg']` - Абсолютный путь к утилите ffmpeg.
  * `$extensions` - расширения файлов, для которых будет задействована команда "Скриншоты".

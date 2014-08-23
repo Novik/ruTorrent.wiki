@@ -1,7 +1,5 @@
-----
-= Plugin `_task` =
-----
+# Plugin `_task`
 
-== Описание ==
+## Описание
 
-Сервисный плагин. Реализует API для запука и мониторинга процессов на сервере. Используется в плагинах [PluginMediainfo Mediainfo], [PluginScreenshots Screenshots] и т.п.
+Сервисный плагин. Реализует API для запука и мониторинга процессов на сервере. Используется в плагинах [Mediainfo](PluginMediainfo.ru), [Screenshots](PluginScreenshots.ru) и т.п.

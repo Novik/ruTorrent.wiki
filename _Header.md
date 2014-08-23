@@ -1,1 +1,0 @@
-[![EN](https://github.com/Novik/ruTorrent/wiki/images/United-States-Flag-32.png "See wiki in English")](Home) [![RU](https://github.com/Novik/ruTorrent/wiki/images/Russia-Flag-32.png "Посмотреть вики на русском")](Home.ru) [![FR](https://github.com/Novik/ruTorrent/wiki/images/France-Flag-32.png "Voir le wiki en Français")](Home.fr)

@@ -1,4 +1,4 @@
-﻿#О ruTorrent
+﻿# О ruTorrent
 
 ## Введение
 
