@@ -102,7 +102,7 @@ scgi.server = (
 
 ### Cherokee
 
-Если Вы используетете [cherokee-admin](http://www.cherokee-project.com/doc/admin.html), то для конфигурации шлюза достаточно выбрать 
+Если Вы используетете [cherokee-admin](http://cherokee-project.com/doc/other_bundle_cherokee-admin.html), то для конфигурации шлюза достаточно выбрать 
 закладку "behavior" для Вашего виртуального сервера, так:
 
 ![](https://github.com/Novik/ruTorrent/wiki/images/cherokeescgi1.png)
@@ -117,4 +117,4 @@ scgi.server = (
 
 ### Nginx
 
-Мне неизвестны нормально работающие реализации модуля `mod_scgi` для [nginx](http://www.cherokee-project.com/doc/admin.html). Используйте плагин [RPC](PluginRPC.ru) или плагин [HTTPRPC](PluginHTTPRPC.ru).
+Мне неизвестны нормально работающие реализации модуля `mod_scgi` для [nginx](http://nginx.org/ru/). Используйте плагин [RPC](PluginRPC.ru) или плагин [HTTPRPC](PluginHTTPRPC.ru).
