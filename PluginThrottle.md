@@ -6,13 +6,13 @@ In rtorrent version 0.8.5 and later it is possible to set limits of speed for gr
 Throttle plug-in gives a convenient control over this possibility.
 After this plug-in is installed a new option "Channels" will appear in the Settings dialog.
 Speed limits for some (by default - 10) channels can be set here. Assignment of channel number for a particular torrent or for a group of torrents can be made in it's contextual menu.
-Note - "0"-value, conventionally for rTorrent, means "no limits", but not "stop torrent". So the lowest possible limit is 1 Kbps.
+Note - "0"-value, conventionally for rtorrent, means "no limits", but not "stop torrent". So the lowest possible limit is 1 Kbps.
 
-![](images/PluginThrottle/throttle.jpg)
+[![](images/PluginThrottle/throttle.jpg)](images/PluginThrottle/throttle.jpg)
 
 ## How does it work
 
-When ruTorrent starts with installed Thtottle plug-in first time it makes channels with defined speed limits.
+When ruTorrent starts with installed Thtottle plugin first time it makes channels with defined speed limits.
 As these channels will be created after first ruTorrent start only, the speed limits will not work after rtorrent start until first after that start of ruTorrent.
 To avoid this you need to add a special string to the rTorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details).
 
@@ -24,4 +24,4 @@ To avoid this you need to add a special string to the rTorrent configuration fil
 ## Additional tuning
 
 Sould be done in the file `plugins/throttle/conf.php`.
-    * `MAX_THROTTLE` - maximum number of channels. You can make it bigger or smaller.
+ * `MAX_THROTTLE` - maximum number of channels. You can make it bigger or smaller.
