@@ -8,11 +8,11 @@ This plugin is designed to manually or automatically unrar/unzip torrent data.
 
 To manually unpack a torrent, right click on the seeding torrent and select unpack, like shown in this screenshot:
 
-![](images/PluginUnpack/snip01.png)
+[![](images/PluginUnpack/snip01.png)](images/PluginUnpack/snip01.png)
 
 You can also launch a manual unpack from the "files" tab as shown here:
 
-![](images/PluginUnpack/snip02.png)
+[![](images/PluginUnpack/snip02.png)](images/PluginUnpack/snip01.png)
 
 This will open the "Unpack" Dialog window, as shown here:
 
@@ -25,7 +25,7 @@ If you wish to unpack the data to the directory it is in, simply click "OK" , ot
 
 Once you click "OK", your file should unpack, showing something like this in the Logger
 
-![](images/PluginUnpack/snip04.png)
+[![](images/PluginUnpack/snip04.png)](images/PluginUnpack/snip04.png)
 
 ## Automatic Unpack
 
