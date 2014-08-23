@@ -13,10 +13,10 @@ This plugin allows you to switch users or logoff on systems which use authentica
 
 You can install via tarball or svn.  
 
-Assuming rutorrent is installed at /var/www/rutorrent/, to install via tarball do the following:
+Assuming ruTorrent is installed at `/var/www/ruTorrent`, to install via tarball do the following:
 
 {{{
-cd /var/www/rutorrent/plugins/
+cd /var/www/ruTorrent/plugins/
 wget http://rutorrent-logoff.googlecode.com/files/logoff-1.0.tar.gz
 tar -zxf logoff-1.0.tar.gz
 }}}
@@ -24,7 +24,7 @@ tar -zxf logoff-1.0.tar.gz
 Assuming the same install path, to install via svn do the following:
 
 {{{
-cd /var/www/rutorrent/plugins/
+cd /var/www/ruTorrent/plugins/
 svn checkout http://rutorrent-logoff.googlecode.com/svn/trunk/ logoff
 }}}
 
@@ -43,7 +43,7 @@ When clicked, it will bring up the following window:
 
 http://img.skitch.com/20101205-ewkubyt9y18t4cmji1n6mcdh1s.png
 
-If you wish to change user, enter the users name/password in the proper locations and click "Switch User", otherwise click "Log Off" to Log off or "Cancel" to get back to rutorrent as the current user.
+If you wish to change user, enter the users name/password in the proper locations and click "Switch User", otherwise click "Log Off" to Log off or "Cancel" to get back to ruTorrent as the current user.
 
 
 *Note: Currently, if you enter bad information, such as the wrong username or password, you will need to kill the page and reload, otherwise you end up in an infinite loop.*

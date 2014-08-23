@@ -2,13 +2,13 @@
 
 ## Introduction
 
-ruTorrent is a web frontend for [rtorrent](http://rakshasa.github.io/rtorrent) designed to emulate the look and feel of [µTorrent WebUI](http://www.utorrent.com/documentation/webui) so it's appearance is quite similar to the "parent".  The name "RuTorrent" is the combination of µTorrent and rTorrent.
+ruTorrent is a web frontend for [rtorrent](http://rakshasa.github.io/rtorrent) designed to emulate the look and feel of [µTorrent WebUI](http://www.utorrent.com/documentation/webui) so it's appearance is quite similar to the "parent".  The name "ruTorrent" is the combination of µTorrent and rtorrent.
 
 The original version of ruTorrent was based on an older version of µTorrent Webui but has been completely rewritten as of 3.0.  
 
 ## Requirements
 
- *  [rtorrent](http://rakshasa.github.io/rtorrent) 0.8.2 or later, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rTorrent official site](http://rakshasa.github.io/rtorrent).
+ *  [rtorrent](http://rakshasa.github.io/rtorrent) 0.8.2 or later, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rtorrent official site](http://rakshasa.github.io/rtorrent).
  * Web-server with [5.0 php](http://php.net/) 
  * Browser as a local client: 
    * IE 7.0 - 11.0, Firefox 2.x - 31.x - for optimal compatibility.
@@ -26,14 +26,14 @@ For detailed setup and configuration information, see [Installation](Installatio
 
 ## Not implemented
 
- * Authentication -  Currently rutorrent does not have any sort of authentication.  For authentication, use whatever your webserver supports. 
+ * Authentication -  Currently ruTorrent does not have any sort of authentication.  For authentication, use whatever your webserver supports. 
 
 ## Some non-obvious points
 
- * Only enable the "Receive messages from tracker" option in the Settings panel for rTorrent v.0.8.5 or later. Otherwise it can lead to a crash because of incorrect processing of tracker's messages, containing non-UTF-8 characters, by rTorrent. 
- * rTorrent Settings, changed by the user through the "Settings" panel in ruTorrent, are valid until rTorrent restart. After which all settings will be set according to the rTorrent config file ( .rotrrent.rc ).
- * If numbers greater than 2Gb are shown as negative, rTorrent should be recompiled with a xmlrpc-c version 1.11 or later.
- * If the port which rTorrent is listening for requests is changed, it is necessary to make appropriate changes in the ruTorrent configuration file ( see [Config](Config) for more details ) - set the same port number in `ruTorrent/conf/config.php` for the variable `$scgi_port`. 
+ * Only enable the "Receive messages from tracker" option in the Settings panel for rtorrent v.0.8.5 or later. Otherwise it can lead to a crash because of incorrect processing of tracker's messages, containing non-UTF-8 characters, by rtorrent. 
+ * rtorrent Settings, changed by the user through the "Settings" panel in ruTorrent, are valid until rtorrent restart. After which all settings will be set according to the rtorrent config file ( .rotrrent.rc ).
+ * If numbers greater than 2Gb are shown as negative, rtorrent should be recompiled with a xmlrpc-c version 1.11 or later.
+ * If the port which rtorrent is listening for requests is changed, it is necessary to make appropriate changes in the ruTorrent configuration file ( see [Config](Config) for more details ) - set the same port number in `ruTorrent/conf/config.php` for the variable `$scgi_port`. 
  * As stated above, Authentication should be provided by web-server only and does not depend on ruTorrent. If authentication is necessary, make sure the webroot and the scgi mount point are both protected (if you mount the scgi directory in a subdirectory of the webroot, and enable authentication on the webroot, this is sufficent) If either the [The RPC](PluginsRPC) or [HttpRPC](PluginHTTPRPC) plugin is used, the scgi mountpoint (for example, `/RPC2`) folder protection is not necessary.
  * If you are running a multi-user setup, each user should have a different scgi mountpoint.  You can name these mountpoints anything you like, provided you change the configuration settings accordingly, for more info see [Config](Config) and [web-servers](WebSERVER).
 

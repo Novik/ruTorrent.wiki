@@ -72,12 +72,12 @@ The filter manager has SEVERAL options/settings so rather than give you a step b
     (The default is to use only the "Title Field", if you use the others, make sure you know what you are doing, otherwise it could lead to unwanted matches).
   # Directory: This is the save path for the torrent data, having [Plugin_getdir _getdir] plugin helps here.
   # Match Interval: This is the rate at which the filter will download new torrents (the default is always).
-  # Label: This is the label for rutorrent, used mainly to sort the list of seeding torrents (note: if you use auto-tools, and leave this blank, it will automatically label the torrent based on normal auto-tools rules).
+  # Label: This is the label for ruTorrent, used mainly to sort the list of seeding torrents (note: if you use auto-tools, and leave this blank, it will automatically label the torrent based on normal auto-tools rules).
   # Ratio Group:  This is the ratio group you want the matched torrents to be in. (Plugin [PluginRatio ratio] must be installed).
   # Channel:   This is the download/upload channel you want the matched torrents in. (Plugin [PluginThrottle throttle] must be installed).
   # Download options:  These define behavior for matched torrents, don't add the torrent's name to path or don't start download automatically (torrent added to list in "stopped" format).
 
-So to add a filter, just click the ADD button (1). This will create an empty filter rule, give it a name, and enter your regex filter in the Filter section (2). (For more info on regex, see [http://www.regular-expressions.info]. Also, regex filters in rutorrent need to be enclosed in /  /i tags, you could use other tags, but this is the standard, case insensitive tag). An example of a filter might be:
+So to add a filter, just click the ADD button (1). This will create an empty filter rule, give it a name, and enter your regex filter in the Filter section (2). (For more info on regex, see [http://www.regular-expressions.info]. Also, regex filters in ruTorrent need to be enclosed in /  /i tags, you could use other tags, but this is the standard, case insensitive tag). An example of a filter might be:
 {{{
 /Lost.S06E.*/i
 }}}
@@ -138,7 +138,7 @@ Once you have the necessary information, use this format for the feed URL:
 {{{
 http://sometorrentsite.com/rss.php:COOKIE:name1=value;name2=value;
 }}}
-Another way to inform ruTorrent about required cookies is provided via plug-in [PluginCookies Cookies].
+Another way to inform ruTorrent about required cookies is provided via plugin [PluginCookies Cookies].
 
 
 === Autostart rss ===

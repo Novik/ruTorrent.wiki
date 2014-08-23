@@ -1,8 +1,8 @@
-# Rutorrent Label Management Suite
+# ruTorrent Label Management Suite
 
 ## Description
 
-This plugin changes the default label management in rutorrent.
+This plugin changes the default label management in ruTorrent.
 
 ### Download, Install and info
 

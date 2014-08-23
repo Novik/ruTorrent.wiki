@@ -34,7 +34,7 @@ Click "Create ..." This will open the "Create Console window", here you can see 
 
 ![](images/PluginCreate/createrunning.png)
 
-When everything is finished and you see "Done." in the status window, you have the option to download the .torrent file directly from rutorrent by clicking the "Save" button:
+When everything is finished and you see "Done." in the status window, you have the option to download the .torrent file directly from ruTorrent by clicking the "Save" button:
 
 ![](images/PluginCreate/createsave.png)
 

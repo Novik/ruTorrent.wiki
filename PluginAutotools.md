@@ -6,7 +6,7 @@
 
 == Description ==
 
-The plug-in provides some possibilities on automation.
+The plugin provides some possibilities on automation.
 Following functions are realized for now:
  * *Auto Label* automatic creation of labels at addition of new torrent through the web interface.
  * *Auto Move* automatic transferring of torrent data files to other directory on downloading completion.
@@ -37,9 +37,9 @@ For example:
  And *"/media/p2p"* is set as the directory for ready downloads, <br/>
  The files downloaded to *"/usr/p2p/downloads/Video/Movie/`*`.avi"* will be moved to<br/> *"/media/p2p/Video/Movie/`*`.avi"* on downloading completion.
 
-There was an idea to use this plug-in in case when the directory for ready downloads was a mounted resource such as an other disk or SMB share with common access.
+There was an idea to use this plugin in case when the directory for ready downloads was a mounted resource such as an other disk or SMB share with common access.
 
-After file transfer the plug-in searches for file *".mailto"* in directories, from *"/media/p2p/Video/Movie/"* downto *"/media/p2p/"*. If this file is found, e-mail will be sent according to information from this file. Sample file is:
+After file transfer the plugin searches for file *".mailto"* in directories, from *"/media/p2p/Video/Movie/"* downto *"/media/p2p/"*. If this file is found, e-mail will be sent according to information from this file. Sample file is:
 {{{
 TO : user@domain.ru
 FROM : Torrent Downloader<admin@domain.ru>
@@ -67,7 +67,7 @@ With this, you can create a system of watch directories to drop *.torrent* files
 
 === Some features ===
 
- * The plug-in handle correctly a situation with one data directory for several torrents - files will be moved according to torrent file list, instead of simple directory moving.
+ * The plugin handle correctly a situation with one data directory for several torrents - files will be moved according to torrent file list, instead of simple directory moving.
  * If there are files with the same names, as for completed torrent, in the directory for ready downloads, they will be overwritten.
- * The plug-in is integrated with *rTorrent* at web interface loading. The plug-in will not reintegrate with *rTorrent* after *rTorrent* restart until web interface reloading. To avoid it, you may add a specific line to *rTorrent* configuration file (see [Plugins#Starting_plugins_with_rtorrent How to start plugins with rtorrent] for details)
- * For comfortable directory choice on the host for completed downloads it is recommended to install the service plug-in [Plugin_GetDir _getdir]. There will be a possibility of navigation on host file system.
+ * The plugin is integrated with rtorrent at web interface loading. The plugin will not reintegrate with rtorrent after rtorrent restart until web interface reloading. To avoid it, you may add a specific line to rtorrent configuration file (see [Plugins#Starting_plugins_with_rtorrent How to start plugins with rtorrent] for details)
+ * For comfortable directory choice on the host for completed downloads it is recommended to install the service plugin [Plugin_GetDir _getdir]. There will be a possibility of navigation on host file system.

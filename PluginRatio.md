@@ -19,10 +19,10 @@ All these conditions may be phrased as "Seed this torrent until it's ratio reach
 
 # How does it work
 
-When ruTorrent starts first time with plug-in Ratio installed, it creates groups with required parameters. As groups are created only after first ruTorrent's start, in the time between start of rTorrent and then first start of ruTorrent defined ratio limits will not work. 
-To avoid this, some special strings should be added to the rTorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details). 
+When ruTorrent starts first time with plugin Ratio installed, it creates groups with required parameters. As groups are created only after first ruTorrent's start, in the time between start of rtorrent and then first start of ruTorrent defined ratio limits will not work. 
+To avoid this, some special strings should be added to the rtorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details). 
 
-## Additional plug-in adjustment
+## Additional plugin adjustment
 
 Should be done in the file `plugins/ratio/conf.php`.
  * `MAX_RATIO` - the constant defiles maximum number of groups. You can change this value to bigger as well as to lesser.

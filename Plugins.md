@@ -4,23 +4,23 @@ ruTorrent is designed with a robust plugin system.  The reason for this is to al
 
 == Installation ==
 
-To install a plugin, download the tarball from [http://code.google.com/p/rutorrent/downloads/list the download page] and extract it in the plugins directory. (if rutorrent is installed to /var/www/rutorrent this would be
+To install a plugin, download the tarball from [http://code.google.com/p/rutorrent/downloads/list the download page] and extract it in the plugins directory. (if ruTorrent is installed to /var/www/ruTorrent this would be
 {{{
-/var/www/rutorrent/plugins
+/var/www/ruTorrent/plugins
 }}}
-If you use the svn version of rutorrent, you can fetch the plugins via svn as well as follows:
+If you use the svn version of ruTorrent, you can fetch the plugins via svn as well as follows:
 {{{
 svn co http://rutorrent.googlecode.com/svn/trunk/plugins/PLUGIN_NAME
 }}}
 
-Attention! Please install only those plug-ins you really need. The more plug-ins are installed - the longer load of the ruTorrent interface.
+Attention! Please install only those plugins you really need. The more plugins are installed - the longer load of the ruTorrent interface.
 
-*_(note: many plugins will require a commandline php installation to be set in rutorrent/conf/config.php (or rutorrent/conf/users/USERNAME/config.php).  Please check your distro for how to install. )_*
+*_(note: many plugins will require a commandline php installation to be set in `ruTorrent/conf/config.php` (or `ruTorrent/conf/users/USERNAME/config.php`).  Please check your distro for how to install. )_*
 === plugins.ini ===
 
 *_Some of the following information is also included in [Config#Limiting_Plugins_(plugins.ini) Config page]_*
 
-Since 3.0, rutorrent includes a configuration file for plugins called plugin.ini.  It is located at rutorrent/conf/plugins.ini.  As of the writing of this wiki, the default format is as follows:
+Since 3.0, ruTorrent includes a configuration file for plugins called plugin.ini.  It is located at `ruTorrent/conf/plugins.ini`.  As of the writing of this wiki, the default format is as follows:
 
 {{{
 ;; Plugin's permissions. 
@@ -48,12 +48,12 @@ canChangeColumns = yes
 
 These options allow you to change how each plugin behaves and allow you to create a unique configuration for multiple user systems.
 
-For a multiuser system with rutorrent installed at /var/www/rutorrent with users tom dick and harry you would do something like:
+For a multiuser system with ruTorrent installed at /var/www/ruTorrent with users tom dick and harry you would do something like:
 
 {{{
-cp /var/www/rutorrent/conf/plugins.ini /var/www/rutorrent/users/tom
-cp /var/www/rutorrent/conf/plugins.ini /var/www/rutorrent/users/dick
-cp /var/www/rutorrent/conf/plugins.ini /var/www/rutorrent/users/harry
+cp /var/www/ruTorrent/conf/plugins.ini /var/www/ruTorrent/users/tom
+cp /var/www/ruTorrent/conf/plugins.ini /var/www/ruTorrent/users/dick
+cp /var/www/ruTorrent/conf/plugins.ini /var/www/ruTorrent/users/harry
 }}} 
 
 and edit each accordingly.  For more information about multi-user setups, see [Config] and [Installation#Single_user_(or_no_Web_Auth)_OR_Multiuser_(Web_Auth) Installation]
@@ -70,14 +70,14 @@ and edit each accordingly.  For more information about multi-user setups, see [C
 ==== An Example of how to use plugins.ini ====
 
 So why is this useful? Using our 3 user system from the earlier example, lets say
-for harry and dick, you want to completely disable the [PluginRSS RSS] plugin, but you wish to allow tom access to it. You would install [PluginRSS RSS] and add the following to both */var/www/rutorrent/conf/users/harry/plugins.ini* and */var/www/rutorrent/conf/users/dick/plugins.ini
+for harry and dick, you want to completely disable the [PluginRSS RSS] plugin, but you wish to allow tom access to it. You would install [PluginRSS RSS] and add the following to both `/var/www/ruTorrent/conf/users/harry/plugins.ini` and `/var/www/ruTorrent/conf/users/dick/plugins.ini`.
 
 {{{
 [rss]
 enabled = no
 }}}
 
-Lets say you want to let tom use the [PluginUnpack unpack] plugin, but you do not want him to be able to enable "automatic unpack" via the settings window. You might add soemthing like this to */var/www/rutorrent/conf/users/tom/plugins.ini*
+Lets say you want to let tom use the [PluginUnpack unpack] plugin, but you do not want him to be able to enable "automatic unpack" via the settings window. You might add soemthing like this to `/var/www/ruTorrent/conf/users/tom/plugins.ini`
 
 {{{
 [unpack]
@@ -91,15 +91,15 @@ canChangeColumns = yes
 
 === per user plugin config files ===
 
-In the new rutorrent 3.0 multi-user setup, it is possible to have different plugins config settings for each user.  This is done by creating a plugins directory for each user, adding a directory for the plugin you wish to have the config for, and copying the base plugin conf.php to this directory.  For example:  If you have 3 users, tom dick and harry, and you want to have different rss update intervals for each user, you would do something like this: _*(note: the following assumes rutorrent installed at /var/www/rutorrent )*_
+In the new ruTorrent 3.0 multi-user setup, it is possible to have different plugins config settings for each user.  This is done by creating a plugins directory for each user, adding a directory for the plugin you wish to have the config for, and copying the base plugin conf.php to this directory.  For example:  If you have 3 users, tom dick and harry, and you want to have different rss update intervals for each user, you would do something like this: *(note: the following assumes ruTorrent installed at /var/www/ruTorrent)*
 
 {{{
-mkdir -p /var/www/rutorrent/conf/users/tom/plugins/rss
-mkdir -p /var/www/rutorrent/conf/users/dick/plugins/rss
-mkdir -p /var/www/rutorrent/conf/users/harry/plugins/rss
-cp /var/www/rutorrent/plugins/rss/conf.php /var/www/rutorrent/conf/users/tom/plugins/rss
-cp /var/www/rutorrent/plugins/rss/conf.php /var/www/rutorrent/conf/users/dick/plugins/rss
-cp /var/www/rutorrent/plugins/rss/conf.php /var/www/rutorrent/conf/users/harry/plugins/rss
+mkdir -p /var/www/ruTorrent/conf/users/tom/plugins/rss
+mkdir -p /var/www/ruTorrent/conf/users/dick/plugins/rss
+mkdir -p /var/www/ruTorrent/conf/users/harry/plugins/rss
+cp /var/www/ruTorrent/plugins/rss/conf.php /var/www/ruTorrent/conf/users/tom/plugins/rss
+cp /var/www/ruTorrent/plugins/rss/conf.php /var/www/ruTorrent/conf/users/dick/plugins/rss
+cp /var/www/ruTorrent/plugins/rss/conf.php /var/www/ruTorrent/conf/users/harry/plugins/rss
 }}}
 
 then edit accordingly.  This works for all plugins which have a conf.php file.  
@@ -119,13 +119,13 @@ Failure to stop/start rtorrent can result in plugins not behaving as you'd expec
 Plugins will load when the webui is opened.  If you have plugins which need to poll for data (like rss or scheduler) you may wish to have them start when rtorrent starts, regardless of whether or not the webui has been loaded.  In 2.0, this used to require a setting for each plugin via the .rtorrent.rc
 Now, all plugins can be brought up with a single .rtorrent.rc command.  Be sure to edit this command for:
  # php path *_Your path may be different_*
- # rutorrent location *_Rutorrent may be installed in a different location on your syste_*
+ # ruTorrent location *_ruTorrent may be installed in a different location on your syste_*
  # webusername _*you may or may not be using web authentication, if you aren't, remove the username entirely, if you are, edit it accordingly_*
 
-(the following is for user tom with rutorrent installed at /var/www/rutorrent)
+(the following is for user tom with ruTorrent installed at /var/www/ruTorrent)
 
 {{{
-execute = {sh,-c,/usr/bin/php /var/www/rutorrent/php/initplugins.php tom &}
+execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
 }}}
 
 
@@ -134,12 +134,12 @@ execute = {sh,-c,/usr/bin/php /var/www/rutorrent/php/initplugins.php tom &}
 
  # remove the plugin directory, for example, to remove the rpc plugin you might do this:
 {{{
-rm -r /var/www/rutorrent/plugins/rpc/
+rm -r /var/www/ruTorrent/plugins/rpc/
 }}}
  # restart rtorrent. _*This is important for plugins which work with the rtorrent scheduler, such plugins will send a command to rtorrent telling it to do something every x minutes. If you do not restart rtorrent, this even will keep occuring.*_
 
-## Currently there are the following plug-ins:
- * [PluginRPC RPC] - a plug-in for linking rtorrent and a web server. (Replacement for mod_scgi).
+## Currently there are the following plugins:
+ * [PluginRPC RPC] - a plugin for linking rtorrent and a web server. (Replacement for mod_scgi).
  * [PluginErasedata erasedata] - adds "Delete with the data" to the right click context menu.
  * [PluginCreate сreate] - adds the command of new torrent creation.
  * [PluginTrafic trafic] - adds a subsystem of the traffic counting.
@@ -159,7 +159,7 @@ rm -r /var/www/rutorrent/plugins/rpc/
  * [PluginHTTPRPC HTTPRPC] - Similar to [PluginRPC RPC] but with low bandwidth use in mind.
  * [PluginDiskspace Diskspace] -- Shows remaining space on the bottom bar in an easy to read fashion.
  * [PluginUnpack Unpack] -- Unrars and Unzips downloaded torrents.
- * [Plugin_getdir _getdir Plugin]  -- this plugin helps rutorrent find and render directories.
+ * [Plugin_getdir _getdir Plugin]  -- this plugin helps ruTorrent find and render directories.
  * [PluginSource Source] -- This plugin lets you download the .torrent file.
  * [PluginChunks Chunks] -- This plugin shows info on torrent pieces (which pieces have downloaded).
  * [PluginData Data] -- This plugin adds an http download option to the "files" tab and torrent menu.

@@ -1,8 +1,8 @@
-# How to use rutorrent
+# How to use ruTorrent
 
 ## Introduction
 
-This page will serve as a general "how to" for the basic day to day use or rutorrent.
+This page will serve as a general "how to" for the basic day to day use or ruTorrent.
 
 ## Menu Bars
 

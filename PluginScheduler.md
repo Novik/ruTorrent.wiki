@@ -9,18 +9,18 @@ You can enable the scheduler and click the cells to define any of six rtorrent b
  * Unlimited - use predefined UL/DL limits. Default - a VeryBigNumber.
  * Turn Off - stop all torrents.
  * Seeding Only - stop all torrents, then start all torrents stopped by the plugin using predefined UL speed limit (Default - a VeryBigNumber).
- * Limited1, Limited2, Limited3 - use speed limits defined in fields below. "0"-value, conventionally for rTorrent, means "no limits", but not "stop torrent".
+ * Limited1, Limited2, Limited3 - use speed limits defined in fields below. "0"-value, conventionally for rtorrent, means "no limits", but not "stop torrent".
 
 ## How does it work
 
 When ruTorrent starts with installed Scheduler plugin first time it sends a command to the rtorrent scheduler, which begins to call a dedicated script periodically. 
 This script in its turn does all the work.
-Once again - the poll begins only after first start of the ruTorrent. I.e. there will be no any useful action between start of rTorrent and then first start of ruTorrent. 
-To avoid this, a special string should be added to the rTorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details).
+Once again - the poll begins only after first start of the ruTorrent. I.e. there will be no any useful action between start of rtorrent and then first start of ruTorrent. 
+To avoid this, a special string should be added to the rtorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details).
 
-## Additional plug-in adjustment
+## Additional plugin adjustment
 
 Should be done in the file `plugins/scheduler/conf.php`.
  * `SCH_DEF_DL` - the constant defiles DL speed limit which is used in the Unlimited mode. Default - a VeryBigNumber.
  * `SCH_DEF_UL` - the constant defiles UL speed limit which is used in the Unlimited mode. Default - a VeryBigNumber.
- * `$updateInterval` - the variable sets the time interval between calls of the script by rTorrent scheduler (in minutes). Default - 1 hour.
+ * `$updateInterval` - the variable sets the time interval between calls of the script by rtorrent scheduler (in minutes). Default - 1 hour.

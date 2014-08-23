@@ -6,7 +6,7 @@
 
 == Description ==
 
-Some trackers use cookies for the client authentication. It is transparent to user who uses a browser to work with such servers - browser store these cookies and returns them to the server automatically. The user just needs to enter login/password from time to time. But when rTorrent is used to work with such trackers (e.g. adding a torrent via URL) it might be a problem because rTorrent does not understand cookies. So the the information from cookies should be provided for rTorrent separately.
+Some trackers use cookies for the client authentication. It is transparent to user who uses a browser to work with such servers - browser store these cookies and returns them to the server automatically. The user just needs to enter login/password from time to time. But when rtorrent is used to work with such trackers (e.g. adding a torrent via URL) it might be a problem because rtorrent does not understand cookies. So the the information from cookies should be provided for rtorrent separately.
 
 === Where to get contents of cookies? ===
 
@@ -19,11 +19,11 @@ Once all necessary information is found, required URL can be represented in the 
 
 === And put it ===
 
-in the Add Torrent dialog for example. It should be done for each adding URL. It is boring. Thereby this plug-in has been written. It allows user to define a parity host=>cookies just one time and to use URL without any extra additions and searching a browser's cache.
+in the Add Torrent dialog for example. It should be done for each adding URL. It is boring. Thereby this plugin has been written. It allows user to define a parity host=>cookies just one time and to use URL without any extra additions and searching a browser's cache.
 
 == How does it work ==
 
-After the plug-in is installed an additional section "Cookies" will appear in the Settings dialog. In the input form user can define parities host=>cookies. Each definition should be on a separate line. The name of a host should be separated by a vertical line. Different cookies should be separated by a semicolon. Example:
+After the plugin is installed an additional section "Cookies" will appear in the Settings dialog. In the input form user can define parities host=>cookies. Each definition should be on a separate line. The name of a host should be separated by a vertical line. Different cookies should be separated by a semicolon. Example:
 
 [http://rutorrent.googlecode.com/svn/wiki/images/PluginCookies/cookies.jpg]
 

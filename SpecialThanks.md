@@ -55,7 +55,7 @@ And thanks are due to Ivan_83 for his hostname plugin.
 
 ## ScarS
 
-Special thanks go out to ScarS from the rutorrent forums for his 2 plugins:
+Special thanks go out to ScarS from the ruTorrent forums for his 2 plugins:
 
  * [Chat](PluginChat)
  * [Logoff](PluginLogoff)
@@ -74,8 +74,8 @@ Special thanks go out to ScarS from the rutorrent forums for his 2 plugins:
 
 ## Special mention
 
-Also, i would like to say thanks to Alexander from the rutorrent [Forums](http://forums.rutorrent.org) for his low bandwidth bounty. The work which resulted from this bounty will bring huge benefits to the rutorrent community. For more information, see [here](http://forums.rutorrent.org/index.php?topic=192.0).
+Also, i would like to say thanks to Alexander from the ruTorrent [Forums](http://forums.rutorrent.org) for his low bandwidth bounty. The work which resulted from this bounty will bring huge benefits to the ruTorrent community. For more information, see [here](http://forums.rutorrent.org/index.php?topic=192.0).
 
-A Special thanks to Theduckster for the current rutorrent logo.
+A Special thanks to Theduckster for the current ruTorrent logo.
 
 A Special Thanks to Safar for donating the rutorrent.org domain name to the project. 

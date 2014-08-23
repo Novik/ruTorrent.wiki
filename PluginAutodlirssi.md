@@ -7,7 +7,7 @@
 
 == Description ==
 
-Plugin for rutorrent which uses irssi to monitor IRC announce channels and download torrents based on user defined filters.
+Plugin for ruTorrent which uses irssi to monitor IRC announce channels and download torrents based on user defined filters.
 
 
 == 3rd party download site == 
@@ -157,13 +157,13 @@ touch ~/.autodl/autodl.cfg
 }}}
 
 
-==== Install the rutorrent plugin ====
+==== Install the ruTorrent plugin ====
 
 Installing the autodl-irssi-rutorrent plugin is like installing any other plugin
 
-Assuming rutorrent is intalled at /var/www/ issue the following commands:
+Assuming ruTorrent is intalled at /var/www/ issue the following commands:
 {{{
-cd /var/www/rutorrent/plugins
+cd /var/www/ruTorrent/plugins
 sudo svn co https://autodl-irssi.svn.sourceforge.net/svnroot/autodl-irssi/trunk/rutorrent/autodl-irssi
 sudo cp autodl-irssi/_conf.php autodl-irssi/conf.php
 sudo chown -R www-data:www-data autodl-irssi
@@ -373,14 +373,14 @@ http://img.skitch.com/20101103-jc35qxuh4q6syxn9api4jmasyd.png
 http://img.skitch.com/20101103-c1k3t8rkgd12yfhw9sbdd8i8ft.png
 
  * *Save to Watch Folder* - _Save to a watch folder, i.e. /export/home/wonslung/rtorrent/watch_
- * *uTorrent Webui Upload* _Send to torrent web (nevermind this is a rutorrent plugin)_
+ * *uTorrent Webui Upload* _Send to torrent web (nevermind this is a ruTorrent plugin)_
  * *FTP Upload* _Send to an FTP Server_
  * *Run Program* _Run a script/program_
  * *Save to Dynamic Folder _Save to a dynamic folder, i.e. /home/$USER/$(date)$(time)_
 
 ==== Webui ====
 
-These are the settings for the uTorrent web uploader mentioned earlier.  I'm going to bet you won't be needing these for rutorrent.
+These are the settings for the uTorrent web uploader mentioned earlier.  I'm going to bet you won't be needing these for ruTorrent.
 
 http://img.skitch.com/20101103-f2s2jkt5h7rma46gt7r33kkyyj.png
 

@@ -2,7 +2,7 @@
 
 ## Description
 
-This plugin adds a chatbox to multi-user rutorrent installs.  
+This plugin adds a chatbox to multi-user ruTorrent installs.  
 *NOTE:  Currently this is a single server chat program only (if you have multiple servers, this will NOT allow your users to chat across them)*
 
 ### Installation and usage

@@ -13,7 +13,7 @@
 
 Most webservers have some sort of scgi module.  For lowest server load, it's best to use a scgi module.  For lowest BANDWIDTH clients, however, it's best to use [HTTPRPC Plugin](PluginHTTPRPC) (this is not an option for very slow computers, or embedded systems).
 
-_*Also, a note on authentication.  If you are password protecting your rutorrent directory, make sure to set your scgi mountpoint under that directory, or provide authentication for it as well.*_
+_*Also, a note on authentication.  If you are password protecting your ruTorrent directory, make sure to set your scgi mountpoint under that directory, or provide authentication for it as well.*_
 
 ### Apache Specific SCGI Config 
 
@@ -114,7 +114,7 @@ it's important to note the comma between each section.
 
 ### Cherokee Specific SCGI Config 
 
-Cherokee makes everything really easy if you use [cherokee-admin](http://cherokee-project.com/doc/other_bundle_cherokee-admin.html). To add an scgi mount in cherokee, simply select your virtual server (the default server is fine, or you could create one specifically for rutorrent), select the "behavior" tab as show in this screenshot:
+Cherokee makes everything really easy if you use [cherokee-admin](http://cherokee-project.com/doc/other_bundle_cherokee-admin.html). To add an scgi mount in cherokee, simply select your virtual server (the default server is fine, or you could create one specifically for ruTorrent), select the "behavior" tab as show in this screenshot:
 
 ![](https://github.com/Novik/ruTorrent/wiki/images/cherokeescgi1.png)
 
@@ -155,4 +155,4 @@ For more info, see [Nginx Scgi docs](http://wiki.nginx.org/HttpScgiModule)
 
 ## Php Setup 
 
-rutorrent depends on php. I will include some basic php configuation options in the wiki when i have time to write it.  For now, use your distros documentation or google.
+ruTorrent depends on php. I will include some basic php configuation options in the wiki when i have time to write it.  For now, use your distros documentation or google.

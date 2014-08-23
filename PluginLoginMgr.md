@@ -12,22 +12,22 @@ _*NOTE:  This plugin saves passwords in plain text. *_
 
 ==  Installation ==
 
-If you are using the tarball install of rutorrent 3.2, you can download this plugin from the same download page.  
+If you are using the tarball install of ruTorrent 3.2, you can download this plugin from the same download page.  
 
-Assuming you've installed rutorrent to /var/www/rutorrent you could use the following commands:
+Assuming you've installed ruTorrent to /var/www/ruTorrent you could use the following commands:
 
 
 {{{
-cd /var/www/rutorrent/plugins/
+cd /var/www/ruTorrent/plugins/
 wget http://rutorrent.googlecode.com/files/loginmgr-3.2.tar.gz
 tar xzfv loginmgr-3.2.tar.gz
 rm -f loginmgr-3.2.tar.gz
 }}}
 
-If you are using the svn version of rutorrent, you can also install this plugin via SVN.  Assumine the same /var/www/rutorrent/ install directory, you could use the following commands:
+If you are using the svn version of ruTorrent, you can also install this plugin via SVN.  Assumine the same /var/www/ruTorrent/ install directory, you could use the following commands:
 
 {{{
-cd /var/www/rutorrent/plugins/
+cd /var/www/ruTorrent/plugins/
 svn co http://rutorrent.googlecode.com/svn/trunk/plugins/loginmgr
 }}}
 

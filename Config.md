@@ -2,11 +2,11 @@
 
 ## Introduction
 
-How to configure rutorrent, and what each option is for.
+How to configure ruTorrent, and what each option is for.
 
 ## Basics
 
-Since 3.0, ruTorrent keeps all config info for the webui (excluding plugins) in the `conf/` directory. For example, if you installed rutorrent to `/var/www/ruTorrent` the config files would be in
+Since 3.0, ruTorrent keeps all config info for the webui (excluding plugins) in the `conf/` directory. For example, if you installed ruTorrent to `/var/www/ruTorrent` the config files would be in
 `/var/www/ruTorrent/conf`.
 
 The base install comes with 3 config files:
@@ -18,7 +18,7 @@ The base install comes with 3 config files:
 For a single user system (or a system without authentication)  It's fine to keep these files in the `conf/` directory.  For multiple user systems, or systems using web auth, create a subdirectory for each user in `conf/users/` with the webauth username
 (note:  This name may or may not be the same as the user actually running rtorrent)
 
-for example, if you wanted 3 users named tom dick and harry and you had rutorrent installed to `/var/www/ruTorrent` you might do something like this:
+for example, if you wanted 3 users named tom dick and harry and you had ruTorrent installed to `/var/www/ruTorrent` you might do something like this:
 
 ```
 mkdir /var/www/ruTorrent/conf/users/tom
@@ -41,7 +41,7 @@ then edit the `conf.php` file with the user specific settings.
 
 ### config.php
 
-This file is the probably the most important config file in the rutorrent base install. It controls many options. By default, it looks like this:
+This file is the probably the most important config file in the ruTorrent base install. It controls many options. By default, it looks like this:
 
 
 ```
@@ -247,7 +247,7 @@ canChangeCategory = yes
 
 to disable a plugin, simply create a section with the plugin and changed enabled = yes to enabled = no. So, to disable the rss plugin for top you'd copy the plugins.ini file to his directory:
 ```
-cp /var/www/rutorrent/conf/plugins.ini /var/www/rutorrent/conf/users/tom/
+cp /var/www/ruTorrent/conf/plugins.ini /var/www/ruTorrent/conf/users/tom/
 ```
 
 then edit the file, adding something like this:

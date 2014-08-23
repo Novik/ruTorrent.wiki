@@ -2,13 +2,13 @@
 
 ## Description
 
-This plugin lets you search for local torrents running in rutorrent, updating results as you type them.
+This plugin lets you search for local torrents running in ruTorrent, updating results as you type them.
 
 ### Installation
 
 You can install via zip archive or svn.
 
-To install via zip archive, assuming you have rutorrent installed at /var/www/ruTorrent/
+To install via zip archive, assuming you have ruTorrent installed at /var/www/ruTorrent/
 
 ```
 cd /var/www/ruTorrent/plugins/

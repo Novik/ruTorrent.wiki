@@ -2,7 +2,7 @@
 
 ## Description 
 
-The plug-in adds a set of labels on the category panel. These labels are created automatically on the basis of torrents' trackers.
+The plugin adds a set of labels on the category panel. These labels are created automatically on the basis of torrents' trackers.
 
 ![](images/PluginTracklabels/tracklabels.jpg)
 

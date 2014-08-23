@@ -1,11 +1,11 @@
-#summary Retrackers plug-in description
+#summary Retrackers plugin description
 
 == Introduction ==
 
-This plug-in appends specified trackers to the trackers list of all newly added torrents.
+This plugin appends specified trackers to the trackers list of all newly added torrents.
 By the way, torrents may be added by any way - not just via ruTorrent.
 
-After the plug-in is installed an additional section "Retrackers" will appear in the Settings dialog.
+After the plugin is installed an additional section "Retrackers" will appear in the Settings dialog.
 
 [http://rutorrent.googlecode.com/svn/wiki/images/PluginRetrackers/retrackers.jpg]
 
@@ -14,8 +14,8 @@ Usually modifications of the the trackers list for private torrents are not welc
 
 == How does it work ==
 
-After first start of ruTorrent with installed Retrackers plug-in, ruTorrent registers it's own hook for the "New torrent added" event. Then as this event occurs a special script changes the list of trackers in the torrent.
+After first start of ruTorrent with installed Retrackers plugin, ruTorrent registers it's own hook for the "New torrent added" event. Then as this event occurs a special script changes the list of trackers in the torrent.
 
-Once again - the processing will be started until first start of ruTorrent. I.e. there will not be any useful action between start of rTorrent and then first start of ruTorrent. To avoid this, a special string should be added to the rTorrent configuration file (see below).
+Once again - the processing will be started until first start of ruTorrent. I.e. there will not be any useful action between start of rtorrent and then first start of ruTorrent. To avoid this, a special string should be added to the rtorrent configuration file (see below).
 
-To change the list of trackers manually, use plug-in [PluginEdit Edit].
+To change the list of trackers manually, use plugin [PluginEdit Edit].
