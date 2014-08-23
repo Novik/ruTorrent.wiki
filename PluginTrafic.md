@@ -21,7 +21,7 @@ To avoid this issue, we can use the initplugins.php method to load all plugins a
  * Traffic is counted for all trackers in the zeroth group of every torrent.  All other groups will be ignored.
  * Traffic data on the charts may not match up with the tracker's internal statistics because the plugin can only keep track of data provided by rTorrent.  It doesn't know what information has been sent to the tracker.
  
-## Additional plugin configuration ==
+## Additional plugin configuration
 
 You can adjust the update interval (in minutes) by editing the config file.
 
