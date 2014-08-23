@@ -62,7 +62,7 @@ Special thanks go out to ScarS from the rutorrent forums for his 2 plugins:
 
 ## Tranlation Shout outs ==
 
- *(note:  This is likely not an all inclusive list. I have added the information i personally know about, if you provided a translation and i forgot to include it, please email me at wonslung@gmail.com -Wonslung)*_
+ *(note:  This is likely not an all inclusive list. I have added the information i personally know about, if you provided a translation and i forgot to include it, please email me at wonslung@gmail.com -Wonslung)*
 
  * Artem Lopata -- Russian, English and Ukrainian Translations
  * Blueeyes -- Chinese Traditional
