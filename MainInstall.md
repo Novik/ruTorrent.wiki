@@ -12,7 +12,7 @@ ruTorrent **REQUIRES** [rtorrent](http://rakshasa.github.io/rtorrent)  to be com
  * [libssl](http://www.openssl.org/)
  * [xmlrpc-c](http://xmlrpc-c.sourceforge.net/)
  
-## Installing xmlrpc-c ==
+## Installing xmlrpc-c
 It's recommended that you use a newer version of [xmlrpc-c](http://xmlrpc-c.sourceforge.net/).
 
 For example, the svn version.

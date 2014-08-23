@@ -1,6 +1,4 @@
-----
 # Webserver Setup 
-----
 
 ## Basic points 
 
@@ -16,8 +14,6 @@
 Most webservers have some sort of scgi module.  For lowest server load, it's best to use a scgi module.  For lowest BANDWIDTH clients, however, it's best to use [HTTPRPC Plugin](PluginHTTPRPC) (this is not an option for very slow computers, or embedded systems).
 
 _*Also, a note on authentication.  If you are password protecting your rutorrent directory, make sure to set your scgi mountpoint under that directory, or provide authentication for it as well.*_
-
-
 
 ### Apache Specific SCGI Config 
 
@@ -43,7 +39,6 @@ add something like this for each mount:
 SCGIMount /RPC2 127.0.0.1:5000
 ```
 
-
 #### Mod Proxy SCGI 
 
 Recently, i have found this module.  In some situations this might be a better fit _(though i have no idea of the performance differences between mod_scgi and mod_proxy_scgi)_  On OpenSolaris, for instance, there is no mod_scgi package, but mod_proxy_scgi comes with the default apache config.
@@ -53,7 +48,6 @@ It's very simple to use, just add a directive like:
 ```
 ProxyPass /RPC2 scgi://localhost:5000/
 ```
-
 
 ### Lighttpd Specific SCGI Config 
 [Lighttpd](http://www.lighttpd.net) comes with mod_scgi built in, but it is normally not configured by default. To enable it add
@@ -120,17 +114,17 @@ it's important to note the comma between each section.
 
 ### Cherokee Specific SCGI Config 
 
-Cherokee makes everything really easy if you use [cherokee-admin](http://www.cherokee-project.com/doc/admin.html). To add an scgi mount in cherokee, simply select your virtual server (the default server is fine, or you could create one specifically for rutorrent), select the "behavior" tab as show in this screenshot:
+Cherokee makes everything really easy if you use [cherokee-admin](http://cherokee-project.com/doc/other_bundle_cherokee-admin.html). To add an scgi mount in cherokee, simply select your virtual server (the default server is fine, or you could create one specifically for rutorrent), select the "behavior" tab as show in this screenshot:
 
-http://img18.imageshack.us/img18/4320/cherokeescgi1.png
+![](https://github.com/Novik/ruTorrent/wiki/images/cherokeescgi1.png)
 
 Then select "wizards" and "misc" as shown in this screenshot:
 
-http://img580.imageshack.us/img580/6915/cherokeescgi2.png
+![](https://github.com/Novik/ruTorrent/wiki/images/cherokeescgi2.png)
 
 Then select the rtorrent wizard, and set it accordingly, as shown here:
 
-http://img29.imageshack.us/img29/2991/cherokeescgi3.png
+![](https://github.com/Novik/ruTorrent/wiki/images/cherokeescgi3.png)
 
 (_note:  you add php to cherokee in almost the exact same way, except instead of "misc/rtorrent" select "languages/php"_).
 
@@ -161,4 +155,4 @@ For more info, see [Nginx Scgi docs](http://wiki.nginx.org/HttpScgiModule)
 
 ## Php Setup 
 
-rutorrent depends on php.  I will include some basic php configuation options in the wiki when i have time to write it.  For now, use your distros documentation or google.
+rutorrent depends on php. I will include some basic php configuation options in the wiki when i have time to write it.  For now, use your distros documentation or google.
