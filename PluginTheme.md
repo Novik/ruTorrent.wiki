@@ -16,8 +16,7 @@ $defaultTheme = "Oblivion"; // May be "", "Oblivion", "Dark", "Blue" or "Acid"
 
 ?>
 ```
-
-*Note:  This default setting can be changed via the webui.  If it's not set, the default theme will be used *
+_* Note:  This default setting can be changed via the webui.  If it's not set, the default theme will be used *_
 
 ### Adding themes
 
