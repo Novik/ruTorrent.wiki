@@ -6,10 +6,11 @@
 
 ### Где брать содержимое cookies?
 
-    * Файлы cookies в Internet Explorer находятся в `%UserProfile%\Cookies`.
-    * Пользователи Firefox могут найти файлы cookies в меню `Tools (Инструменты) -> Options (Настройки) -> Privacy (Приватность) -> Show Cookies (Показать cookies)`
-    * Пользователи Opera могут найти файлы cookies в меню `Инструменты (Tools) -> Расширенные (Advanced) -> Cookies`.
-    * Пользователям других браузеров следует обратиться к документации своей программы.
+ * Файлы cookies в Internet Explorer находятся в `%UserProfile%\Cookies`.
+ * Пользователи Firefox могут найти файлы cookies в меню `Tools (Инструменты) -> Options (Настройки) -> Privacy (Приватность) -> Show Cookies (Показать cookies)`
+ * Пользователи Opera могут найти файлы cookies в меню `Инструменты (Tools) -> Расширенные (Advanced) -> Cookies`.
+ * Пользователям других браузеров следует обратиться к документации своей программы.
+
 После нахождения всей требуемой информации можно представить нужный URL в следующем формате:
  `http://некий-торрент-сайт.com/file.torrent:COOKIE:name1=value;name2=value;`
 
