@@ -65,4 +65,3 @@
 * [Error Messages](ErrorMessages)
 * [Future Plans](FuturePlans)
 * [Special Thanks](SpecialThanks)
-* [Updates](Updates)
