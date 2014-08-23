@@ -1,7 +1,3 @@
-----
-= Plugin _noty =
-----
-
-<wiki:toc />
+# Plugin _noty
 
 *Under construction*

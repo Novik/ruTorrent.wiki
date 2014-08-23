@@ -1,7 +1,3 @@
-----
-= Plugin Feeds =
-----
-
-<wiki:toc />
+# Plugin Feeds
 
 *Under construction*

@@ -1,7 +1,3 @@
-----
-= Plugin History =
-----
-
-<wiki:toc />
+# Plugin History
 
 *Under construction*

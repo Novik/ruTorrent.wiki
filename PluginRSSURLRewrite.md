@@ -1,7 +1,3 @@
-----
-= Plugin RSSURLRewrite =
-----
-
-<wiki:toc />
+# Plugin RSSURLRewrite
 
 *Under construction*

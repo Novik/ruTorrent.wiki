@@ -1,7 +1,3 @@
-----
-= Plugin Check_Port =
-----
-
-<wiki:toc />
+# Plugin Check_Port
 
 *Under construction*

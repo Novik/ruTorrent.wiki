@@ -1,7 +1,3 @@
-----
-= Plugin _task =
-----
-
-<wiki:toc />
+# Plugin _task
 
 *Under construction*

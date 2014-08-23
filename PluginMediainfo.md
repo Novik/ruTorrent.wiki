@@ -1,7 +1,3 @@
-----
-= Plugin Mediainfo =
-----
-
-<wiki:toc />
+# Plugin Mediainfo
 
 *Under construction*

@@ -1,7 +1,3 @@
-----
-= Plugin Rutracker_check =
-----
-
-<wiki:toc />
+# Plugin Rutracker_check
 
 *Under construction*

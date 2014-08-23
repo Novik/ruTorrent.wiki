@@ -1,7 +1,3 @@
-----
-= Plugin LookAt =
-----
-
-<wiki:toc />
+# Plugin LookAt
 
 *Under construction*

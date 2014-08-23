@@ -1,7 +1,3 @@
-----
-= Plugin ExtRatio =
-----
-
-<wiki:toc />
+# Plugin ExtRatio
 
 *Under construction*

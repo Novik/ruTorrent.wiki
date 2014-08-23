@@ -1,7 +1,3 @@
-----
-= Plugin Screenshots =
-----
-
-<wiki:toc />
+# Plugin Screenshots
 
 *Under construction*

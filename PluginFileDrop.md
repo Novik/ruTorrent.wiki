@@ -1,7 +1,3 @@
-----
-= Plugin FileDrop =
-----
-
-<wiki:toc />
+# Plugin FileDrop
 
 *Under construction*
