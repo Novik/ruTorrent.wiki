@@ -1,6 +1,3 @@
-----
-Rutorrent Webui
-----
   * [Home](Home)
     * [Versions](Versions)
   * [Installation](Installation)
@@ -13,8 +10,6 @@ Rutorrent Webui
     * [Config](Config)
     * [RCP/XMLRPC Security](RPCSecurity)
     * [Downloading](Downloading)
-      * [Get From SVN](GetFromSVN)
-      * [Tar Ball Download](http://code.google.com/p/rutorrent/downloads/list)
     * [Plugins](Plugins)
       * Current plugins
         * [RPC](PluginRPC)

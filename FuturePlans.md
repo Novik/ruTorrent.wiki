@@ -1,9 +1,5 @@
-----
-=Future plans=
-----
+# Future plans
 
-<wiki:TOC />
-
-== Description ==
+## Description
 
 *Under construction*

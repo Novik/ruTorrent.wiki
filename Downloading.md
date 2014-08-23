@@ -1,22 +1,4 @@
-----
-= Downloading ruTorrent =
-----
-==  Tar Balls ==
+# Downloading ruTorrent
 
-[https://bintray.com/novik65/generic/ruTorrent Downloading page]
-
-== SVN ==
-
-[GetFromSVN SVN guide]
-
-----
-= Downloading rTorrent =
-----
-
-== Tar Balls ==
-
-[http://libtorrent.rakshasa.no/downloads/ rTorrent Download Page]
-
-== Get from SVN ==
-
-[http://libtorrent.rakshasa.no/wiki/Download SVN link Page]
+ * [GitHub, development version](https://github.com/Novik/ruTorrent/tarball/master)
+ * [Archive, stable version](https://bintray.com/novik65/generic/ruTorrent)
