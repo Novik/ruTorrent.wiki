@@ -4,7 +4,7 @@
 
 Плагин добавляет новую закладку с таблицей "История": 
 
-![](ru/images/PluginHistory/result.png)
+[![](ru/images/PluginHistory/result.png)](ru/images/PluginHistory/result.png)
 
 В которой протоколируются разнообразные действия с закачками.
 После установки плагина в настройках ruTorrent появляется соответствующий раздел: 

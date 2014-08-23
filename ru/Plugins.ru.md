@@ -101,5 +101,5 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
  * [Chat](PluginChat) - добавляет чат для общения с другими пользователями.
  * [Logoff](PluginLogoff) - плагин позволяет менять текущего пользователя и разлогиниваться.
  * [InstantSearch](PluginInstantSearch) - при поиске среди локальных закачек результат будет показываться непосредственно по мере набора строки к поиску.
- * [rutorrentMobile](https://github.com/zebraxxl/rutorrentMobile) - мобильная версия ruTorrent.
+ * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - мобильная версия ruTorrent.
  

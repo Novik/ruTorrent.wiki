@@ -11,7 +11,7 @@
 
 Выглядит это примерно так:
 
-![](ru/images/PluginGeoIP/geoip.jpg)
+[![](ru/images/PluginGeoIP/geoip.jpg)](ru/images/PluginGeoIP/geoip.jpg)
 
 Замечу, что данный плагин может существенно замедлить обновление списка показываемых пиров. Для роутеров и прочих embedded систем применение плагина не рекомендую.
 
