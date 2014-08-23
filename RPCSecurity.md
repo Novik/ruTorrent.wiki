@@ -13,7 +13,7 @@ If you are using a webserver for SCGI (apache's mod_scgi for instance)  be sure 
 
 Another thing you can do is use the [RPC](PluginRPC) or [HttpRPC](PluginHTTPRPC) plugins. 
 
-_*Note:  If you use one of these plguins, do not set up SCGI via the webserver, if you do it defeats the purpose _*
+*Note:  If you use one of these plguins, do not set up SCGI via the webserver, if you do it defeats the purpose *
 
 ### Brock's Script
 
