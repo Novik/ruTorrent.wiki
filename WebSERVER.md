@@ -4,20 +4,20 @@
 
   * ruTorrent is written in javascript and php, so your webserver must be setup for php.
   * ruTorrent communicates with rtorrent via an SCGI gateway. For this you need:
-    * Webserver with Mod_SCGI or something equivalent.
-    * [RPC Plugin](PluginRPC)
+    * Webserver with `mod_scgi` or something equivalent. Or
+    * [RPC Plugin](PluginRPC) or
     * [HTTPRPC Plugin](PluginHTTPRPC) (similar to [RPC Plugin](PluginRPC), but designed with low bandwidth use in mind).
   * There are multiple ways to configure a webserver, this page is not meant as a all inclusive guide.
 
 ## SCGI setup 
 
-Most webservers have some sort of scgi module.  For lowest server load, it's best to use a scgi module.  For lowest BANDWIDTH clients, however, it's best to use [HTTPRPC Plugin](PluginHTTPRPC) (this is not an option for very slow computers, or embedded systems).
+Most webservers have some sort of scgi module.  For lowest server load, it's best to use a scgi module.  For lowest bandwidth clients, however, it's best to use [HTTPRPC Plugin](PluginHTTPRPC) (this is not an option for very slow computers, or embedded systems).
 
 _*Also, a note on authentication.  If you are password protecting your ruTorrent directory, make sure to set your scgi mountpoint under that directory, or provide authentication for it as well.*_
 
 ### Apache Specific SCGI Config 
 
-Apache doesn't come wiht mod_scgi, you need to install it. This is different for each distro, for ubuntu/debian it is:
+Apache doesn't come with `mod_scgi`, you need to install it. This is different for each distro, for ubuntu/debian it is:
 
 ```
 apt-get install libapache2-mod-scgi
@@ -31,7 +31,7 @@ cd /usr/ports/www/mod_scgi && make install clean
 
 (some distros require you to enable this module manually, consult your distro for specific information about loading apache modules).
 
-Once you have mod_scgi installed and loaded, adding scgi mounts is almost trival.
+Once you have `mod_scgi` installed and loaded, adding scgi mounts is almost trival.
 
 add something like this for each mount:
 
@@ -41,7 +41,7 @@ SCGIMount /RPC2 127.0.0.1:5000
 
 #### Mod Proxy SCGI 
 
-Recently, i have found this module.  In some situations this might be a better fit _(though i have no idea of the performance differences between mod_scgi and mod_proxy_scgi)_  On OpenSolaris, for instance, there is no mod_scgi package, but mod_proxy_scgi comes with the default apache config.
+Recently, i have found this module.  In some situations this might be a better fit _(though i have no idea of the performance differences between `mod_scgi` and `mod_proxy_scgi`)_  On OpenSolaris, for instance, there is no `mod_scgi` package, but `mod_proxy_scgi` comes with the default apache config.
 
 
 It's very simple to use, just add a directive like:
@@ -50,7 +50,7 @@ ProxyPass /RPC2 scgi://localhost:5000/
 ```
 
 ### Lighttpd Specific SCGI Config 
-[Lighttpd](http://www.lighttpd.net) comes with mod_scgi built in, but it is normally not configured by default. To enable it add
+[Lighttpd](http://www.lighttpd.net) comes with `mod_scgi` built in, but it is normally not configured by default. To enable it add
 ```
 server.modules += ( "mod_scgi" )
 ```
@@ -152,7 +152,3 @@ location /RPC2 {
 ```
 
 For more info, see [Nginx Scgi docs](http://wiki.nginx.org/HttpScgiModule)
-
-## Php Setup 
-
-ruTorrent depends on php. I will include some basic php configuation options in the wiki when i have time to write it.  For now, use your distros documentation or google.

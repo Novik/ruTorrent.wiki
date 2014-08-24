@@ -52,7 +52,7 @@ On a [FreeBSD](http://www.freebsd.org/) system with [Ports](http://www.freebsd.o
 cd /usr/ports/net-p2p/rtorrent/ && make install clean
 ```
 
-## rtorrent Setup and Configuration =
+## rtorrent Setup and Configuration
 
 rtorrent can be run as any user (or multiple users).  Generally, it's a bad idea to run rtorrent as the root user, so create a unique user, and make sure to add a .rtorrent.rc.
 Make sure to enable scgi port with something like this:
