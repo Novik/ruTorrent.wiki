@@ -1,14 +1,13 @@
 * [Home](Home)
   * [Versions](Versions)
-* [Installation](Installation)
-  * [rtorrent Install](MainInstall)
+* Installation and configuration
+  * [rtorrent](MainInstall)
   * [Web Server](WebSERVER)
     * [Apache](WebSERVER#apache-specific-scgi-config)
     * [Lighttpd](WebSERVER#lighttpd-specific-scgi-config)
     * [Cherokee](WebSERVER#cherokee-specific-scgi-config)
     * [Nginx](WebSERVER#nginx-scgi-notes)
-* [Config](Config)
-* [RCP/XMLRPC Security](RPCSecurity)
+  * [ruTorrent](Config)
 * [Downloading](Downloading)
 * [Plugins](Plugins)
   * Current plugins

@@ -8,7 +8,7 @@ This plugin lets you search for local torrents running in ruTorrent, updating re
 
 You can install via zip archive or svn.
 
-To install via zip archive, assuming you have ruTorrent installed at /var/www/ruTorrent/
+To install via zip archive, assuming you have ruTorrent installed at `/var/www/ruTorrent/`
 
 ```
 cd /var/www/ruTorrent/plugins/
@@ -17,7 +17,7 @@ unzip instantsearch.1.0.zip
 rm instantsearch.1.0.zip
 ```
 
-To install via svn, assuming the same install path of /var/www/ruTorrent/
+To install via svn, assuming the same install path of `/var/www/ruTorrent/`
 
 ```
 cd /var/www/ruTorrent/plugins/

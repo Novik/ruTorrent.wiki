@@ -2,7 +2,7 @@
 
 ## Description
 
-![](images/PluginGeoIP/geoip.jpg)
+[![](images/PluginGeoIP/geoip.jpg)](images/PluginGeoIP/geoip.jpg)
 
 ## Requirements
 
