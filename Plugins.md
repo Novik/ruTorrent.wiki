@@ -1,19 +1,22 @@
 # Plugins
 
 ruTorrent is designed with a robust plugin system. The reason for this is to allow users to customize the behavior of the WebUI, and exlude the parts they do not need.
+
 Every plugin has his own directory inside `ruTorrent/plugins`.
-Attention! Please install only those plugins you really need. The more plugins are installed - the longer load of the ruTorrent interface.
+
+**Attention!** Please install only those plugins you really need. The more plugins are installed - the longer load of the ruTorrent interface.
+
 *(note: many plugins will require a commandline php installation to be set in `ruTorrent/conf/config.php` (or `ruTorrent/conf/users/USERNAME/config.php`).  Please check your distro for how to install.)*
 
 ## Uninstallation
 
-Three cases are exist:
+Three cases are exists:
 
  1. Remove plugins directory with all its contents. Or
  2. [Mark plugin as not loaded](Config#pluginsini) in the file `conf/plugins.ini`. Or
  3. Mark plugin as not loaded on the ruTorrent interface (check context menu on the tab 'Plugins'). This way may be unavailable for some plugins.
  
-*Attention!* If you select points 1 or 2, don't forget to restart rtorrent after this.
+**Attention!** If you select points 1 or 2, don't forget to restart rtorrent after this.
 
 ## Configuration
 
@@ -92,12 +95,12 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
  * [_task](Plugin_task) - this plugin provides the possibility of running various scripts on the host system.
 
 ## 3rd Party Plugins
- * [PluginAutodlirssi Autodl-irssi] - irc bot for auto downloading.
- * [PluginPause Pause] -- plugin to pause the ui
- * [PluginTaddLabel tadd-labels] - plugin which makes labeling torrents easier
- * [PluginHostname HostName] - plugin which show host column for peers
- * [PluginNFO NFO] - plugin for displaying the content of the .nfo file
- * [PluginChat Chat] - plugin adds a chatbox
- * [PluginLogoff Logoff] - plugin allows you to switch users or logoff
- * [PluginInstantSearch InstantSearch] - plugin allows you to search for running torrents, displaying results instantly
+ * [Autodl-irssi](PluginAutodlirssi) - irc bot for auto downloading.
+ * [Pause](PluginPause) -- plugin to pause the ui
+ * [tadd-labels](PluginTaddLabel) - plugin which makes labeling torrents easier
+ * [HostName](PluginHostname) - plugin which show host column for peers
+ * [NFO](PluginNFO)  - plugin for displaying the content of the .nfo file
+ * [Chat](PluginChat) - plugin adds a chatbox
+ * [Logoff](PluginLogoff) - plugin allows you to switch users or logoff
+ * [InstantSearch](PluginInstantSearch) - plugin allows you to search for running torrents, displaying results instantly
  * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - ruTorrent for mobile devices.
