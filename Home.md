@@ -22,7 +22,7 @@ The original version of ruTorrent was based on an older version of µTorrent Web
 
 ## Setup and Configuration 
 
-For detailed setup and configuration information, see [Installation](Installation), [Web Server Setup](WebSERVER) and [Config](Config).  Any questions should be asked in the [support forums](http://forums.rutorrent.org). If you have an issue or a bug, [open a ticket](https://github.com/Novik/ruTorrent/issues).
+For detailed setup and configuration information, see [rtorrent installation](MainInstall), [Web Server Setup](WebSERVER) and [ruTorrent config](Config).  Any questions should be asked in the [support forums](http://forums.rutorrent.org). If you have an issue or a bug, [open a ticket](https://github.com/Novik/ruTorrent/issues).
 
 ## Not implemented
 
@@ -31,11 +31,11 @@ For detailed setup and configuration information, see [Installation](Installatio
 ## Some non-obvious points
 
  * Only enable the "Receive messages from tracker" option in the Settings panel for rtorrent v.0.8.5 or later. Otherwise it can lead to a crash because of incorrect processing of tracker's messages, containing non-UTF-8 characters, by rtorrent. 
- * rtorrent Settings, changed by the user through the "Settings" panel in ruTorrent, are valid until rtorrent restart. After which all settings will be set according to the rtorrent config file ( .rotrrent.rc ).
+ * rtorrent Settings, changed by the user through the "Settings" panel in ruTorrent, are valid until rtorrent restart. After which all settings will be set according to the rtorrent config file (.rotrrent.rc).
  * If numbers greater than 2Gb are shown as negative, rtorrent should be recompiled with a xmlrpc-c version 1.11 or later.
- * If the port which rtorrent is listening for requests is changed, it is necessary to make appropriate changes in the ruTorrent configuration file ( see [Config](Config) for more details ) - set the same port number in `ruTorrent/conf/config.php` for the variable `$scgi_port`. 
+ * If the port which rtorrent is listening for requests is changed, it is necessary to make appropriate changes in the ruTorrent configuration file (see [ruTorrent config](Config) for more details) - set the same port number in `ruTorrent/conf/config.php` for the variable `$scgi_port`. 
  * As stated above, Authentication should be provided by web-server only and does not depend on ruTorrent. If authentication is necessary, make sure the webroot and the scgi mount point are both protected (if you mount the scgi directory in a subdirectory of the webroot, and enable authentication on the webroot, this is sufficent) If either the [The RPC](PluginsRPC) or [HttpRPC](PluginHTTPRPC) plugin is used, the scgi mountpoint (for example, `/RPC2`) folder protection is not necessary.
- * If you are running a multi-user setup, each user should have a different scgi mountpoint.  You can name these mountpoints anything you like, provided you change the configuration settings accordingly, for more info see [Config](Config) and [web-servers](WebSERVER).
+ * If you are running a multi-user setup, each user should have a different scgi mountpoint.  You can name these mountpoints anything you like, provided you change the configuration settings accordingly, for more info see [ruTorrent config](Config) and [Web Server Setup](WebSERVER).
 
 ## Browsers specialties
  
