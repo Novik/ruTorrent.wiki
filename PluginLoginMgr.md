@@ -3,7 +3,8 @@
 ## Description
 
 This plugin is used to login to 3rd party torrent sites.  It's designed to be used in cased where cookies fail.  It is a support plugin used for [RSS](PluginRSS) and [ExtSearch](PluginExtsearch).
-*NOTE:  This plugin saves passwords in plain text.*
+
+**Attention!**  This plugin saves passwords in plain text.
 
 ## Usage
 
@@ -33,7 +34,7 @@ Then, on the left side select "Accounts"  Which should bring up the menu shown h
 
 ![](images/PluginLoginMgr/loginmgr.png)
 
- 1. **_Accounts tab** This opens the gui settings for LoginMgr
- 2. **_Login:**  Enter the username for the site here
- 3. **_Password:**  Enter the password for the site here
- 4. **_Enabled** Checkbox: Enabled/Disable LoginMgr for each site
+ 1. **Accounts tab** This opens the gui settings for LoginMgr
+ 2. **Login:**  Enter the username for the site here
+ 3. **Password:**  Enter the password for the site here
+ 4. **Enabled** Checkbox: Enabled/Disable LoginMgr for each site

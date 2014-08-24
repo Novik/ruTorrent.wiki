@@ -2,8 +2,9 @@
 
 ## Description
 
-This plugin is designed as a easy to use replacement for the mod_scgi (or similar) webserver module, with emphasis on extremely low bandwidth use. 
-If you install this plugin, you do not need to use mod_scgi or [the RPC Plugin](PluginRPC). 
+This plugin is designed as a easy to use replacement for the `mod_scgi` (or similar) webserver module, with emphasis on extremely low bandwidth use. 
+If you install this plugin, you do not need to use `mod_scgi` or [the RPC Plugin](PluginRPC). 
+
 *Note: This plugin requires a faster server, and is not recommended for embedded systems, like a router or slow computer.*
 
 It simplifies system setup and adds a layer of security. (There is no `/RPC2` mount point exposed with this plugins. 
