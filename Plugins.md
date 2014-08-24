@@ -15,7 +15,7 @@ Three cases are exist:
  
 *Attention!* If you select points 1 or 2, don't forget to restart rtorrent after this.
 
-## Настройка плагинов
+## Configuration
 
 With [multiusers configuration](Config#multiuser-and-singleuser-configuration) you have ability to configure every plugin for every user separately. 
 For that you must create directory `ruTorrent/conf/users/USERNAME/plugins/plugin-name`, 

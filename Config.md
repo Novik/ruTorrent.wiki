@@ -3,7 +3,7 @@
 ## Installation
 
 Simply [download](Downloading) and unpack archive to the web server root directory. All resulting files must be accessible for reading from web server user. 
-Directory `ruTorrent/share` (with all its contents) must be accessible for reading and writing for both (rtorrent and web server) users.
+Directory `ruTorrent/share` (with all its contents) must be accessible for reading and writing for both rtorrent and web server users.
 
 ## Configuration
 
@@ -13,7 +13,7 @@ The base install comes with 3 config files:
   * `access.ini`
   * `plugins.ini`
 
-Plugins may have his own configuration files, in common case, this is a file `conf.php` inside plugin directory.
+Plugins may have his own configuration files, in common case, this is a file `conf.php` inside plugins directory.
 
 ### config.php
 
@@ -85,8 +85,6 @@ This file is the probably the most important config file in the ruTorrent base i
 ```
 
 #### Link to rtorrent
-
-XMLRPC Mount Point  - This defaults to `/RPC2` but can be set to anything inside your webspace.  If you are setting up multiple users, each user would get a different setting here.  This setting is required, don't remove it.
 
  * `$scgi_host = "127.0.0.1";`
 
@@ -298,6 +296,6 @@ cp /var/www/ruTorrent/conf/* /var/www/ruTorrent/conf/users/harry/
 ```
 After that don't forget to edit files `config.php`, `access.ini` and `plugins.ini` inside users directory.
 
-*Note:* In any case ruTorrent will load main file `conf/config.php`. And only after that - users config file. As result, users config file may contain only difference from the main config file. This technique is not applicable to the files `access.ini` and `plugins.ini`.
+*Note: In any case ruTorrent will load main file `conf/config.php`. And only after that - users config file. As result, users config file may contain only difference from the main config file. This technique is not applicable to the files `access.ini` and `plugins.ini`.*
 
-Some plugins may have his own configuration files, and you also can configure its separately for each user.
+Some plugins may have his own configuration files, and you also [can configure](Plugins#configuration) its separately for each user.
