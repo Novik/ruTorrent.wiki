@@ -24,7 +24,7 @@ These include:
 
 ### Left Side Menu
 
-![](images/leftside.png)
+<img src='images/leftside.png' align='left'/>
 
  * **State:** Sorts torrents by category
  * **All:** All torrents, running, stopped, seeding, finished.
@@ -37,6 +37,8 @@ These include:
  * **Tracker:** Lets you sort by Tracker (Requires the [TrackLabels](PluginTracklabels) Plugin)
  * **Search:** Lets you sort by local Search Query.
  * **Feeds:** Lets you view rss items (requires the [RSS](PluginRSS) plugin).
+ 
+<br clear='both'/> 
 
 ### Tabs ![](images/tabs2.png)
 
@@ -48,7 +50,7 @@ The tabs are:
  * **Peers** : This tab displays peer information for the current torrent. (Will also show country flag for each peer if [GeoIP](PluginGeoIP) is installed).
  * **Speed** : This tab shows a graph of upload and download speed over the last few minutes.
  * **Plugins** : This tab shows installed and active plugins.
- * **Trafic** : This tab shows per tracker, and overal Traffic statistics in a variety of time intervals. (Requires [Traffic Plugin](PluginTrafic).
+ * **Trafic** : This tab shows per tracker, and overal Traffic statistics in a variety of time intervals. (Requires [Traffic](PluginTrafic) Plugin).
  * **Chunks** : This tab shows which pieces of a torrent have downloaded (Requires [Chunks](PluginChunks) Plugin).
  * **Logger** : This tab shows error messages, and other system events.
 
