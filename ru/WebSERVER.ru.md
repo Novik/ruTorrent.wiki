@@ -117,4 +117,13 @@ scgi.server = (
 
 ### Nginx
 
-Мне неизвестны нормально работающие реализации модуля `mod_scgi` для [nginx](http://nginx.org/ru/). Используйте плагин [RPC](PluginRPC.ru) или плагин [HTTPRPC](PluginHTTPRPC.ru).
+Nginx версии 0.8.42 (или новее) так же имеет собственный scgi модуль. Конфигурация:
+
+```
+location /RPC2 {
+  include scgi_params;
+  scgi_pass localhost:5000;
+}
+```
+
+Подробнее см. [документацию](http://wiki.nginx.org/HttpScgiModule).
