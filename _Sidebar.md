@@ -60,6 +60,7 @@
     * [Chat](PluginChat)
     * [Logoff](PluginLogoff)
     * [InstantSearch](PluginInstantSearch)
+    * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile)
 * [Usage](Usage)
 * [Error Messages](ErrorMessages)
 * [Future Plans](FuturePlans)
