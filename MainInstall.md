@@ -2,10 +2,8 @@
 
 ## Introduction
 
-Since version 0.7.8 most distros have [rtorrent](http://rakshasa.github.io/rtorrent) compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/). If you are using a relatively current distro (e.g. Ubuntu 10.04LTS or newer) installation is as simple is using your package manager.
-
-    sudo apt-get install rtorrent
-    sudo pacman -S rtorrent
+Most distros do not come with [rtorrent](http://rakshasa.github.io/rtorrent) compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/).
+ruTorrent **REQUIRES** [rtorrent](http://rakshasa.github.io/rtorrent)  to be compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/).
 
 ## Dependencies:
  * [gcc](http://gcc.gnu.org/)
