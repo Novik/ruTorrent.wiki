@@ -6,13 +6,11 @@ This plugin shows the contents of the .nfo file for a given torrent.
 
 ## Installation
 
-Download from [here](http://srious.biz/nfo.tar.gz), extract and add to `ruTorrent/plugins` directory. Assuming you have ruTorrent installed at `/var/www/ruTorrent` issue the following commands:
+Download from [here](https://github.com/AceP1983/ruTorrent-plugins) using Subversion (svn), add the `nfo` directory to `ruTorrent/plugins` directory. Assuming you have ruTorrent installed at `/var/www/ruTorrent` issue the following commands:
 
 ```
 cd /var/www/ruTorrent/plugins/
-wget http://srious.biz/nfo.tar.gz
-tar xzfv nfo.tar.gz
-rm nfo.tar.gz
+svn checkout https://github.com/AceP1983/ruTorrent-plugins/trunk/nfo
 ```
 
 ## Usages
