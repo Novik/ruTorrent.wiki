@@ -4,31 +4,31 @@
 
 ## Introduction
 
-ruTorrent is a web frontend for [rtorrent](http://libtorrent.rakshasa.no/) designed to emulate the look and feel of [µTorrent WebUI](http://www.utorrent.com/documentation/webui) so it's appearance is quite similar to the "parent".  The name "RuTorrent" is the combination of µTorrent and rTorrent.
+ruTorrent est une interface web pour [rtorrent](http://libtorrent.rakshasa.no/) conçue pour imiter l'aspect et la convivialité de µTorrent WebUI, par conséquent cette apparence est très similaire au "parent". Le nom "ruTorrent" vient de la combinaison de rTorrent et µTorrent.
 
-The original version of ruTorrent was based on an older version of µTorrent Webui but has been completely rewritten as of 3.0.  
+La version originale de ruTorrent était fondée sur une version antérieure de µTorrent WebUI, mais a été entièrement réécrit pour la 3.0.  
 
-## Requirements
+## Pré-requis
 
- * [rTorrent](http://libtorrent.rakshasa.no/) 0.8.2 or later, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rTorrent official site](http://libtorrent.rakshasa.no).
- * Web-server with [php 5.0](http://php.net/) 
- * Browser as a local client: 
-   * IE 7.0, IE 8.0, Firefox 2.x, Firefox 3.x - for optimal compatibility.
-   * IE 6.0 - not supported.
-   * Konqueror 3.5.9 - OK, except charts on tabs Speed and Traffic. 
-   * Opera 9.x/10.x - works fine. 
-   * Safari 3.x - works, but pictures may not be displayed when https-protocol is used. Probably this is a browser issue. Try to adjust a server not to make keep-alive connections.
-   * Google Chrome 4.1.249.1045 - the same as Safari. (_some users have reported issues with reloading in chrome, see issue 243_).
+ * [rTorrent](http://libtorrent.rakshasa.no/) 0.8.2 ou ultérieure, compilé avec le support [xmlrpc-c](http://xmlrpc-c.sourceforge.net/). Si vous ne savez pas où l'obtenir pour votre système, vous êtes invités à consulter le [site officiel de rTorrent](http://libtorrent.rakshasa.no).
+ * Serveur web avec [php 5.x](http://php.net/) 
+ * Navigateur comme client local : 
+   * IE 7.0, IE 8.0, Firefox 2.x, Firefox 3.x - pour une compatibilité optimale.
+   * IE 6.0 - non compatible.
+   * Konqueror 3.5.9 - OK, à l'exception des tableaux dans l'onglet "Vitesse" et "Trafic". 
+   * Opera 9.x/10.x - fonctionne bien. 
+   * Safari 3.x - fonctionne, mais les images peuvent ne pas s'afficher avec l'utilisation du protocole https. C'est surement un problème du navigateur. Essayez de configurer un serveur pour ne pas garder les connexions actives.
+   * Google Chrome 4.1.249.1045 - pareil que Safari. (_quelques utilisateurs ont signalé des problèmes avec le rafraîchissement dans Chrome, voir le problème 242_).
 
- Other browsers have not been tested yet.
+ Les autres navigateurs n'ont pas encore été testés.
 
-## Setup and Configuration 
+## Installation et Configuration
 
-For detailed setup and configuration information, see [Installation] [Web Server Setup](WebSERVER) and [Config].  Any questions should be asked in the [support forums](http://forums.rutorrent.org). If you have an issue or a bug, [open a ticket](http://code.google.com/p/rutorrent/issues/entry).
+Pour des informations détaillées sur l'installation et la configuration, voir [Installation] [Web Server Setup](WebSERVER) et [Config]. Toute question doit être posé dans le [forum Support - Français](http://forums.rutorrent.org/index.php?&board=43.0). Si vous avez un problème ou un bug, [ouvrez un ticket](https://github.com/Novik/ruTorrent/issues/new).
 
-## Not implemented
+## Non implémentée
 
- * Authentication -  Currently rutorrent does not have any sort of authentication.  For authentication, use whatever your webserver supports. 
+ * Authentification - Pour le moment, ruTorrent n'a aucune sorte d'authentification. Pour l'authentification, utilisez n'importe quelle que votre serveur web accepte. 
 
 ## Some non-obvious points
 
@@ -47,4 +47,4 @@ For detailed setup and configuration information, see [Installation] [Web Server
   
 ## ruTorrent Forums
 
-If you have any questions, please post them in the [forums](http://forums.rutorrent.org). If you have an issue, or have found a bug, please report it on the [Issues Page](http://code.google.com/p/rutorrent/issues/list).
+If you have any questions, please post them in the [forums](http://forums.rutorrent.org). If you have an issue, or have found a bug, please report it on the [Issues Page](https://github.com/Novik/ruTorrent/issues).
