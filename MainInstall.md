@@ -61,5 +61,5 @@ rtorrent can be run as any user (or multiple users).  Generally, it's a bad idea
 Make sure to enable scgi port with something like this:
 
 ```
-scgi_port = 127.0.0.1:5001
+scgi_port = 127.0.0.1:5000
 ```
