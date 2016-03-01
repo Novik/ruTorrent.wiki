@@ -38,3 +38,9 @@
 
  Reasons for this are usually similar to ones described for the previous error message except for the problem is not with web-server user but with rtorrent user.
  Note - if PHP is working in the system, it does not always mean  that the interpreter exists in the system too. The package php-cli is necessary. Web-server may use e. g. php-fcgi which does not contain an interpreter.
+
+* **rTorrent user can't access external program (...)**
+Check that all php files in `plugins` directory have execute permissions set, rtorrent user has access to all directories up to the `rutorrent/php` dir and r/x permission for `rutorrent/php/test.sh`. The latter can be checked with
+```sh
+$ sudo -u <rtorrent_user> sh <ruTorrent_install_dir>/php/test.sh
+```
