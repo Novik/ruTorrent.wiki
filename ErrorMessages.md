@@ -2,7 +2,7 @@
 
  * **Error: torrent is doesn't passed to rTorrent.**
 
- The error may occur in attempt to add a torrent for download. It means ruTorrent could not process the link to the torrent-file of the torrent-file itself correctly. There could be severeal possible reasons: the torrent tracker requires an authorization or the torrent-file was spoiled during dowload.
+ The error may occur in attempt to add a torrent for download. It means ruTorrent could not process the link to the torrent-file of the torrent-file itself correctly. There could be severeal possible reasons: the torrent tracker requires an authorization or the torrent-file was spoiled during download.
 
  * **PHP module PCRE is not installed. ruTorrent will not work.**
 
