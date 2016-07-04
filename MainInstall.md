@@ -40,6 +40,7 @@ wget https://github.com/rakshasa/rtorrent/archive/0.9.4.tar.gz
 tar xzfv libtorrent-0.13.4.tar.gz
 tar xzfv rtorrent-0.9.4.tar.gz
 cd libtorrent-0.13.4
+bash autogen.sh
 ./configure
 make
 make install
