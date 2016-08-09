@@ -35,16 +35,17 @@ This installed `xmlrpc-c-config` to `/usr/local/bin/xmlrpc-c-config`
 Now, provided you have the other dependencies for rtorrent installed, you can install libtorrent and rtorrent as follows:
 
 ```
-wget https://github.com/rakshasa/libtorrent/archive/0.13.4.tar.gz
-wget https://github.com/rakshasa/rtorrent/archive/0.9.4.tar.gz
-tar xzfv libtorrent-0.13.4.tar.gz
-tar xzfv rtorrent-0.9.4.tar.gz
-cd libtorrent-0.13.4
+wget https://github.com/rakshasa/libtorrent/archive/0.13.6.tar.gz
+wget https://github.com/rakshasa/rtorrent/archive/0.9.6.tar.gz
+tar xzfv 0.13.6.tar.gz
+tar xzfv 0.9.6.tar.gz
+cd libtorrent-0.13.6
 bash autogen.sh
 ./configure
 make
 make install
-cd ../rtorrent-0.9.4/
+cd ../rtorrent-0.9.6/
+bash autogen.sh
 ./configure --with-xmlrpc-c=/usr/local/bin/xmlrpc-c-config
 make
 make install
