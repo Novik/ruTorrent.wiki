@@ -44,3 +44,7 @@ Check that all php files in `plugins` directory have execute permissions set, rt
 ```sh
 $ sudo -u <rtorrent_user> sh <ruTorrent_install_dir>/php/test.sh
 ```
+if you get errors executing the above file, you may have accidentally converted the file to DOS line ending. Convert it to Unix by using `dos2unix`
+```
+ $ dos2unix php/test.sh
+```
