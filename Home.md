@@ -42,7 +42,3 @@ For detailed setup and configuration information, see [rtorrent installation](Ma
  * For proper page rendering of the context menus, make sure javascript is enabled in [Firefox](http://www.mozilla.com/en-US/firefox/firefox.html) and [Opera](http://www.opera.com/).
  * F1 shows included hot-keys.  This works flawlessly only in Firefox.
  * Some Browser Add-ons cause problems.
-  
-## ruTorrent Forums
-
-If you have any questions, please post them in the [forums](http://forums.rutorrent.org). If you have an issue, or have found a bug, please report it on the [Issues Page](https://github.com/Novik/ruTorrent/issues).
