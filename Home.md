@@ -2,7 +2,7 @@
 
 ## Introduction
 
-ruTorrent is a web frontend for [rtorrent](http://rakshasa.github.io/rtorrent) designed to emulate the look and feel of [µTorrent WebUI](http://www.utorrent.com/documentation/webui) so it's appearance is quite similar to the "parent".  The name "ruTorrent" is the combination of µTorrent and rtorrent.
+ruTorrent is a web frontend for [rtorrent](http://rakshasa.github.io/rtorrent) designed to emulate the look and feel of [µTorrent WebUI](http://www.utorrent.com/documentation/webui) so its appearance is quite similar to the "parent".  The name "ruTorrent" is the combination of µTorrent and rtorrent.
 
 The original version of ruTorrent was based on an older version of µTorrent Webui but has been completely rewritten as of 3.0.  
 
