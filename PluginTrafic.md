@@ -1,7 +1,7 @@
 # Plugin Trafic
 
 ## Description
-The Trafic plugin is a subsystem for monitoring rtorrent traffic totals. It tracks both system wide and per-tracker totals.  The plugin can display totals in three formats, hourly, daily, and mouthly.  Statistics can be cleaned out at any time by clicking the "Clear" button on the interface (see screenshot).
+The Trafic plugin is a subsystem for monitoring rtorrent traffic totals. It tracks both system wide and per-tracker totals.  The plugin can display totals in three formats, hourly, daily, and monthly.  Statistics can be cleaned out at any time by clicking the "Clear" button on the interface (see screenshot).
 
 [![](images/PluginTrafic/trafic_small.jpg)](images/PluginTrafic/trafic_big.jpg)
 
