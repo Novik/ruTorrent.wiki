@@ -9,7 +9,7 @@ The original version of ruTorrent was based on an older version of µTorrent Web
 ## Requirements
 
  *  [rtorrent](http://rakshasa.github.io/rtorrent) 0.8.2 or later, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rtorrent official site](http://rakshasa.github.io/rtorrent).
- * Web-server with [5.0 php](http://php.net/) 
+ * Web-server with [PHP 5](http://php.net/) 
  * Browser as a local client: 
    * IE 7.0 - 11.0, Firefox 2.x - 31.x - for optimal compatibility.
    * IE 6.0 - not supported.
