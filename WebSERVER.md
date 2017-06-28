@@ -142,7 +142,7 @@ vserver!20!rule!500!match!request = ^/RPC1
 
 ### Nginx SCGI notes 
 
-Nginx  0.8.42 and newer has a scgi module.  It's enabled by default when you build nginx.  It's config options are failry simple.
+Nginx  0.8.42 and newer has a scgi module.  It's enabled by default when you build nginx.  It's config options are fairly simple.
 
 ```
 location /RPC2 {
