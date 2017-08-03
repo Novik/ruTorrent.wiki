@@ -1,5 +1,5 @@
 * [Home](Home)
-  * [Versions](Versions)
+* [Downloading](Downloading)
 * Installation and configuration
   * [rtorrent](MainInstall)
   * [Web Server](WebSERVER)
@@ -8,7 +8,6 @@
     * [Cherokee](WebSERVER#cherokee-specific-scgi-config)
     * [Nginx](WebSERVER#nginx-scgi-notes)
   * [ruTorrent](Config)
-* [Downloading](Downloading)
 * [Plugins](Plugins)
   * Current plugins
     * [_getdir](Plugin_getdir)
@@ -62,6 +61,7 @@
     * [InstantSearch](PluginInstantSearch)
     * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile)
 * [Usage](Usage)
+* [Versions](Versions)
 * [Error Messages](ErrorMessages)
 * [Future Plans](FuturePlans)
 * [Special Thanks](SpecialThanks)
