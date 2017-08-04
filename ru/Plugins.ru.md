@@ -47,55 +47,55 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
 
 ## Список плагинов
 
- * [RPC](PluginRPC.ru) - плагин, осуществляющий связь между rtorrent и веб-сервером. (Замена `mod_scgi`).
- * [EraseData](PluginErasedata.ru) - добавляет в контекстное меню закачки пункт "Удалить вместе с данными".
- * [Сreate](PluginCreate.ru) - добавляет команду создания нового торрента.
- * [Trafic](PluginTrafic.ru) - реализует подсистему учета трафика.
- * [RSS](PluginRSS.ru) - реализует работу с RSS рассылками.
- * [RSSURLRewrite](PluginRSSURLRewrite.ru) - формирование URL для элементов RSS рассылок.
- * [Edit](PluginEdit.ru) - позволяет редактировать список трекеров существующей закачки.
- * [Throttle](PluginThrottle.ru) - позволяет устанавливать отдельные ограничения скорости для группы закачек.
- * [Retrackers](PluginRetrackers.ru) - автоматически дописывает в добавляемые закачки необходимые ретрекеры. 
- * [Cookies](PluginCookies.ru) - позволяет задавать набор cookies для трекеров, использующих соответствующую авторизацию.
- * [LoginMgr](PluginLoginMgr.ru) - позволяет задавать логин/пароль для доступа к ряду трекеров, с которыми использование плагина cookies невозможно.
- * [ExtSearch](PluginExtsearch.ru) - реализует поиск раздач по ряду сайтов.
- * [Scheduler](PluginScheduler.ru) - реализует ограничения скорости закачки/отдачи в зависимости от часа суток и дня недели.
- * [AutoTools](PluginAutotools.ru) -  реализует некоторые функции автоматизации (autolabel, automove).
- * [DataDir](PluginDataDir.ru) - позволяет сменить каталог данных торрента.
- * [TrackLabels](PluginTracklabels.ru) - добавляет набор автоматически формируемых по трекерам меток закачек на панель категорий.
- * [GeoIP](PluginGeoIP.ru) - показывает флаги и названия стран для пиров. 
- * [Ratio](PluginRatio.ru) - позволяет устанавливать отдельные ограничения ратио для группы закачек. 
- * [Show_peers_like_wtorrent](PluginShow_peers_like_wtorrent.ru) - меняет формат выдачи столбцов "Сиды" и "Пиры" для списка закачек. 
- * [SeedingTime](PluginSeedingtime.ru) - добавляет в список закачек дополнительные столбецы, в которых фиксируется время добавления и завершения каждой закачки. 
- * [HTTPRPC](PluginHTTPRPC.ru) - плагин, осуществляющий связь между rtorrent и веб-сервером. (Замена mod_scgi для слабого канала).
- * [DiskSpace](PluginDiskspace.ru) - индикатор свободного места на диске.
- * [Unpack](PluginUnpack.ru) - распаковка архивов.
  * [_getdir](Plugin_getdir.ru) - сервисный плагин, позволяющий осуществлять удобную навигацию по директориям сервера.
- * [Source](PluginSource.ru) - добавляет в контекстное меню закачки пункт "Получить .torrent файл".
- * [Chunks](PluginChunks.ru) - показывает информацию о скачанных частях закачки.
- * [Data](PluginData.ru) - добавляет в контекстное меню файла закачки пункт "Получить файл по HTTP".
- * [Cpuload](PluginCpuload.ru) - индикатор загрузки процессора.
- * [Theme](PluginTheme.ru) - смена стиля оформления ruTorrent.
- * [Feeds](PluginFeeds.ru) - доступ к текущим закачкам средствами RSS.
- * [Rutracker_check](PluginRutracker_check.ru) - проверка обновления торрента на трекере rutracker.org.
- * [LookAt](PluginLookAt.ru) - поиск информации о закачке на внешних ресурсах.
- * [Screenshots](PluginScreenshots.ru) - показывает скриншоты из файлов закачки.
- * [Check_Port](PluginCheckPort.ru) - индикатор статуса входящего порта rtorrent.
- * [Mediainfo](PluginMediainfo.ru) - показывает дополнительную информацию о файлах закачки.
- * [History](PluginHistory.ru) - хранит историю последних действий над закачками.
- * [IPad](PluginIPad.ru) - "костыль" для работы с ruTorrent из под iPad.
- * [FileDrop](PluginFileDrop.ru) - позволяет добавлять .torrent файлы с помощью drag-n-drop.
- * [ExtRatio](PluginExtRatio.ru) - автоматизация устанавки ограничений ратио для закачек. 
  * [_noty](Plugin_noty.ru) - сервисный плагин, изменяющий формат вывода сообщений в лог.
  * [_task](Plugin_task.ru) - сервисный плагин, позволяющий выполнять скрипты из-под пользователя rtorrent и визуально контролировать процесс выполнения.
+ * [AutoTools](PluginAutotools.ru) -  реализует некоторые функции автоматизации (autolabel, automove).
+ * [Check_Port](PluginCheckPort.ru) - индикатор статуса входящего порта rtorrent.
+ * [Chunks](PluginChunks.ru) - показывает информацию о скачанных частях закачки.
+ * [Cookies](PluginCookies.ru) - позволяет задавать набор cookies для трекеров, использующих соответствующую авторизацию.
+ * [Cpuload](PluginCpuload.ru) - индикатор загрузки процессора.
+ * [Сreate](PluginCreate.ru) - добавляет команду создания нового торрента.
+ * [Data](PluginData.ru) - добавляет в контекстное меню файла закачки пункт "Получить файл по HTTP".
+ * [DataDir](PluginDataDir.ru) - позволяет сменить каталог данных торрента.
+ * [DiskSpace](PluginDiskspace.ru) - индикатор свободного места на диске.
+ * [Edit](PluginEdit.ru) - позволяет редактировать список трекеров существующей закачки.
+ * [EraseData](PluginErasedata.ru) - добавляет в контекстное меню закачки пункт "Удалить вместе с данными".
+ * [ExtRatio](PluginExtRatio.ru) - автоматизация устанавки ограничений ратио для закачек.
+ * [ExtSearch](PluginExtsearch.ru) - реализует поиск раздач по ряду сайтов.
+ * [Feeds](PluginFeeds.ru) - доступ к текущим закачкам средствами RSS.
+ * [FileDrop](PluginFileDrop.ru) - позволяет добавлять .torrent файлы с помощью drag-n-drop.
+ * [GeoIP](PluginGeoIP.ru) - показывает флаги и названия стран для пиров.
+ * [History](PluginHistory.ru) - хранит историю последних действий над закачками.
+ * [HTTPRPC](PluginHTTPRPC.ru) - плагин, осуществляющий связь между rtorrent и веб-сервером. (Замена mod_scgi для слабого канала).
+ * [IPad](PluginIPad.ru) - "костыль" для работы с ruTorrent из под iPad.
+ * [LoginMgr](PluginLoginMgr.ru) - позволяет задавать логин/пароль для доступа к ряду трекеров, с которыми использование плагина cookies невозможно.
+ * [LookAt](PluginLookAt.ru) - поиск информации о закачке на внешних ресурсах.
+ * [Mediainfo](PluginMediainfo.ru) - показывает дополнительную информацию о файлах закачки.
+ * [Ratio](PluginRatio.ru) - позволяет устанавливать отдельные ограничения ратио для группы закачек.
+ * [Retrackers](PluginRetrackers.ru) - автоматически дописывает в добавляемые закачки необходимые ретрекеры.
+ * [RPC](PluginRPC.ru) - плагин, осуществляющий связь между rtorrent и веб-сервером. (Замена `mod_scgi`).
+ * [RSS](PluginRSS.ru) - реализует работу с RSS рассылками.
+ * [RSSURLRewrite](PluginRSSURLRewrite.ru) - формирование URL для элементов RSS рассылок.
+ * [Rutracker_check](PluginRutracker_check.ru) - проверка обновления торрента на трекере rutracker.org.
+ * [Scheduler](PluginScheduler.ru) - реализует ограничения скорости закачки/отдачи в зависимости от часа суток и дня недели.
+ * [Screenshots](PluginScreenshots.ru) - показывает скриншоты из файлов закачки.
+ * [SeedingTime](PluginSeedingtime.ru) - добавляет в список закачек дополнительные столбецы, в которых фиксируется время добавления и завершения каждой закачки.
+ * [Show_peers_like_wtorrent](PluginShow_peers_like_wtorrent.ru) - меняет формат выдачи столбцов "Сиды" и "Пиры" для списка закачек.
+ * [Source](PluginSource.ru) - добавляет в контекстное меню закачки пункт "Получить .torrent файл".
+ * [Theme](PluginTheme.ru) - смена стиля оформления ruTorrent.
+ * [Throttle](PluginThrottle.ru) - позволяет устанавливать отдельные ограничения скорости для группы закачек.
+ * [TrackLabels](PluginTracklabels.ru) - добавляет набор автоматически формируемых по трекерам меток закачек на панель категорий.
+ * [Trafic](PluginTrafic.ru) - реализует подсистему учета трафика.
+ * [Unpack](PluginUnpack.ru) - распаковка архивов.
 
 ## Плагины прочих разработчиков
  * [Autodl-irssi](PluginAutodlirssi) - irc бот для автоматизации закачек.
- * [Pause](PluginPause) - реализует паузу в автообновлении UI.
- * [tadd-labels](PluginTaddLabel) - плагин для работы с метками.
- * [NFO](PluginNFO) - реализует показ .nfo файла закачки.
  * [Chat](PluginChat) - добавляет чат для общения с другими пользователями.
- * [Logoff](PluginLogoff) - плагин позволяет менять текущего пользователя и разлогиниваться.
  * [InstantSearch](PluginInstantSearch) - при поиске среди локальных закачек результат будет показываться непосредственно по мере набора строки к поиску.
+ * [Logoff](PluginLogoff) - плагин позволяет менять текущего пользователя и разлогиниваться.
+ * [NFO](PluginNFO) - реализует показ .nfo файла закачки.
+ * [Pause](PluginPause) - реализует паузу в автообновлении UI.
  * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - мобильная версия ruTorrent.
- 
+ * [tadd-labels](PluginTaddLabel) - плагин для работы с метками.
+
