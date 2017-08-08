@@ -5,6 +5,8 @@
 Some trackers use cookies for the client authentication. It is transparent to user who uses a browser to work with such servers - browser store these cookies and returns them to the server automatically. The user just needs to enter login/password from time to time. But when rtorrent is used to work with such trackers (e.g. adding a torrent via URL) it might be a problem because rtorrent does not understand cookies. 
 So the the information from cookies should be provided for rtorrent separately.
 
+![](images/PluginCookies/cookies.png)
+
 ### Where to get contents of cookies?
 
  * Cookie files in Internet Explorer are located in `%UserProfile%\Cookies`. 
@@ -25,6 +27,9 @@ in the Add Torrent dialog for example. It should be done for each adding URL. It
 
 After the plugin is installed an additional section "Cookies" will appear in the Settings dialog. In the input form user can define parities host=>cookies. Each definition should be on a separate line. The name of a host should be separated by a vertical line. Different cookies should be separated by a semicolon. Example:
 
-![](images/PluginCookies/cookies.jpg)
+```
+lostfilm.tv|pass=0123456789abcdef0123456789abcdef;uid=123456;
+novafilm.tv|pass=0123456789abcdef0123456789abcdef;uid=345673;
+```
 
 That's all. Now all operations with an URL on the server side will be performed using necessary cookies. But be careful! The name of the host should be exactly the same as used. For example `www.some-torrents.com` and `some-torrents.com` will be considered as two different hosts. So, add a separate string for each instance.
