@@ -28,7 +28,7 @@ Optional: Fill in the checkboxed
  * Start seeding *this will add the torrent to the download list immediately upon creation*
  * Private Torrent *select this if you are uploading to a private tracker*
 
-![](images/PluginCreate/createc5.png)
+![](images/PluginCreate/create5.png)
 
 Click "Create..." This will open the "Console" window, here you can see the progress, any status information and errors that occur:
 
