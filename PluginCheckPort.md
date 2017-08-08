@@ -4,4 +4,4 @@
 
 This plugin adds an incoming port status indicator to the bottom bar.
 
-![](images/PluginCheck_Port/check_port.png.png)
+![](images/PluginCheck_Port/check_port.png)
