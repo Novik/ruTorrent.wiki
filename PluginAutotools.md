@@ -8,6 +8,8 @@ Following functions are realized for now:
  * **Auto Move** automatic transferring of torrent data files to other directory on downloading completion.
  * **Auto Watch** automatic adding torrents to rtorrent via nested set of watch directories.
 
+![](images/PluginAutotools/autotools.png)
+
 ## Auto Label
 Label will be created automatically, if:
  * Label is created by template, that can be set in Autotools options page. 
