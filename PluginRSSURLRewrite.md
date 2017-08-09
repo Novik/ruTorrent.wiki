@@ -1,3 +1,9 @@
 # Plugin RSSURLRewrite
 
-*Under construction*
+## Description
+
+This plugin extends the functionality of the RSS plugin.
+
+![](images/PluginRSSURLRewrite/rssurlrewrite1.png)
+
+![](images/PluginRSSURLRewrite/rssurlrewrite2.png)
