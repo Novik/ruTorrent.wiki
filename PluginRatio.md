@@ -17,7 +17,7 @@ All these conditions may be phrased as "Seed this torrent until it's ratio reach
 
 ![](images/PluginRatio/ratio1.png)
 
-![](images/PluginRatio/ratio1.png)
+![](images/PluginRatio/ratio2.png)
 
 # How does it work
 
