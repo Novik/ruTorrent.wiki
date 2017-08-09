@@ -4,18 +4,18 @@
 
 You can enable the scheduler and click the cells to define any of six rtorrent behavior types at each particular hour of 168 week hours.
 
-![](images/PluginScheduler/scheduler.jpg)
+![](images/PluginScheduler/scheduler.png)
 
  * Unlimited - use predefined UL/DL limits. Default - a VeryBigNumber.
- * Turn Off - stop all torrents.
- * Seeding Only - stop all torrents, then start all torrents stopped by the plugin using predefined UL speed limit (Default - a VeryBigNumber).
+ * Turn off - stop all torrents.
+ * Seeding only - stop all torrents, then start all torrents stopped by the plugin using predefined UL speed limit (Default - a VeryBigNumber).
  * Limited1, Limited2, Limited3 - use speed limits defined in fields below. "0"-value, conventionally for rtorrent, means "no limits", but not "stop torrent".
 
 ## How does it work
 
-When ruTorrent starts with installed Scheduler plugin first time it sends a command to the rtorrent scheduler, which begins to call a dedicated script periodically. 
+When ruTorrent starts with installed Scheduler plugin first time it sends a command to the rtorrent scheduler, which begins to call a dedicated script periodically.
 This script in its turn does all the work.
-Once again - the poll begins only after first start of the ruTorrent. I.e. there will be no any useful action between start of rtorrent and then first start of ruTorrent. 
+Once again - the poll begins only after first start of the ruTorrent. I.e. there will be no any useful action between start of rtorrent and then first start of ruTorrent.
 To avoid this, a special string should be added to the rtorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details).
 
 ## Additional plugin adjustment
