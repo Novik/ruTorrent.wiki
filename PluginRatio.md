@@ -3,7 +3,7 @@
 ## Description
 
 Since version 0.8.5 rtorrent has a capability to set ratio limits for groups of torrents. The plugin allows to manage it conveniently.
-When the plugin is installed a new section "Ratio groups" appears in the Settings dialog.
+When the plugin is installed a new section "Ratio Groups" appears in the Settings dialog.
 Here user can define limits of ratio for some (by default - 8) groups.
 Assignation of group to one or several torrents is performed by selecting an appropriate option in the context menu of torrents.
 
@@ -15,12 +15,14 @@ Perameters of groups are:
 
 All these conditions may be phrased as "Seed this torrent until it's ratio reach Min and with that uploaded not less than UL megabytes. Stop seeding any way if the ratio has reached Max".
 
-![](images/PluginRatio/ratio.jpg)
+![](images/PluginRatio/ratio1.png)
+
+![](images/PluginRatio/ratio1.png)
 
 # How does it work
 
-When ruTorrent starts first time with plugin Ratio installed, it creates groups with required parameters. As groups are created only after first ruTorrent's start, in the time between start of rtorrent and then first start of ruTorrent defined ratio limits will not work. 
-To avoid this, some special strings should be added to the rtorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details). 
+When ruTorrent starts first time with plugin Ratio installed, it creates groups with required parameters. As groups are created only after first ruTorrent's start, in the time between start of rtorrent and then first start of ruTorrent defined ratio limits will not work.
+To avoid this, some special strings should be added to the rtorrent configuration file (see [How to start plugins with rtorrent](Plugins#starting-plugins-with-rtorrent) for details).
 
 ## Additional plugin adjustment
 
