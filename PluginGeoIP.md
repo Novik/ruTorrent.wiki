@@ -2,7 +2,9 @@
 
 ## Description
 
-[![](images/PluginGeoIP/geoip.jpg)](images/PluginGeoIP/geoip.jpg)
+This plugin shows geolocation of peers for the selected torrent.
+
+![](images/PluginGeoIP/geoip.png)
 
 ## Requirements
 
