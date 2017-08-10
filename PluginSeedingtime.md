@@ -5,7 +5,7 @@
 The plugin adds the columns 'Finished' and 'Added' to the torrents list. This columns contains the time when download of the torrent was completed and, accordingly, the time when torrent was added.
 As example:
 
-![](images/PluginSeedingtime/seedingtime.jpg)
+![](images/PluginSeedingtime/seedingtime.png)
 
 Of course the column contains values only for torrents completed/added after the plugin installed.
 
