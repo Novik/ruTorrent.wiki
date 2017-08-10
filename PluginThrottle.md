@@ -8,7 +8,9 @@ After this plugin is installed a new option "Channels" will appear in the Settin
 Speed limits for some (by default - 10) channels can be set here. Assignment of channel number for a particular torrent or for a group of torrents can be made in it's contextual menu.
 Note - "0"-value, conventionally for rtorrent, means "no limits", but not "stop torrent". So the lowest possible limit is 1 Kbps.
 
-[![](images/PluginThrottle/throttle.jpg)](images/PluginThrottle/throttle.jpg)
+![](images/PluginThrottle/throttle1.png)
+
+![](images/PluginThrottle/throttle2.png)
 
 ## How does it work
 
