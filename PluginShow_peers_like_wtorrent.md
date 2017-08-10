@@ -16,7 +16,7 @@ get_peers_accounted (t_get_scrape_incomplete)
 I.e. the sum of seeds/peers by scrape of all torrent's trackers is shown in brackets.
 As shown below:
 
-![](images/PluginPeers/peers_like_wtorrent.jpg)
+![](images/PluginShow_peers_like_wtorrent/show_peers_like_wtorrent.png)
 
 Another front-end for rtorrent [wTorrent](http://www.wtorrent-project.org) shows this information similarly.
 If you mostly use private trackers this plugin is useless for you. Scrape is disabled on such trackers and you will have less information than without this plugin - there always will be zero in brackets.
