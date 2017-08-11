@@ -1,12 +1,10 @@
 # Special Thanks
 
-This is just a page to give special thanks to a few people who have helped the project.  This is by no means an all inclusive list. 
+This is just a page to give special thanks to a few people who have helped the project. This is by no means an all inclusive list.
 
 ## dmrom
- 
-A big special thanks goes to dmrom. 
 
-his contributions include:
+A big special thanks goes to dmrom, his contributions include:
 
  * [_getdir](Plugin_getdir)
  * [Auto Tools](PluginAutotools)
@@ -15,16 +13,14 @@ his contributions include:
 
 ## Zoltan Csala
 
-A big special thanks goes out to Zoltan Csala
-
-his contributions include:
+A big special thanks goes out to Zoltan Csala, his contributions include:
 
  * [Chunks](PluginChunks)
  * [GeoIP](PluginGeoIP)
 
 ## Brock / stfnborg
 
-A really big thanks goes out to Brock for his amazing irc plugin. 
+A really big thanks goes out to Brock for his amazing irc plugin.
 
  * [Autodl-irssi](PluginAutodlirssi)
 
@@ -60,9 +56,9 @@ Special thanks go out to ScarS from the ruTorrent forums for his 2 plugins:
  * [Chat](PluginChat)
  * [Logoff](PluginLogoff)
 
-## Tranlation Shout outs ==
+## Tranlation Shout outs
 
- *(note:  This is likely not an all inclusive list. I have added the information i personally know about, if you provided a translation and i forgot to include it, please email me at wonslung@gmail.com -Wonslung)*
+ *(note: This is likely not an all inclusive list. I have added the information i personally know about, if you provided a translation and i forgot to include it, please email me at wonslung@gmail.com -Wonslung)*
 
  * Artem Lopata -- Russian, English and Ukrainian Translations
  * Blueeyes -- Chinese Traditional
@@ -78,4 +74,4 @@ Also, i would like to say thanks to Alexander from the ruTorrent [Forums](http:/
 
 A Special thanks to Theduckster for the current ruTorrent logo.
 
-A Special Thanks to Safar for donating the rutorrent.org domain name to the project. 
+A Special Thanks to Safar for donating the rutorrent.org domain name to the project.
