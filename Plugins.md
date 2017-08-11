@@ -59,7 +59,7 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
 ## Currently there are the following plugins:
  * [_getdir](Plugin_getdir) - this plugin helps ruTorrent find and render directories.
  * [_noty](Plugin_noty) - this plugin provides the notification functionality for other plugins.
- * _noty2 - replacement for _noty using the Web Notifications API instead of the jQuery plugin noty
+ * [_noty2](Plugin_noty2) - replacement for _noty using the Web Notifications API instead of the jQuery plugin noty.
  * [_task](Plugin_task) - this plugin provides the possibility of running various scripts on the host system.
  * [AutoTools](PluginAutotools) -  realizes some automation functions (autolabel, automove).
  * [Check_Port](PluginCheckPort) - adds an incoming port status indicator to the bottom bar.

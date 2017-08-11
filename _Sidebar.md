@@ -12,6 +12,7 @@
   * Current plugins
     * [_getdir](Plugin_getdir)
     * [_noty](Plugin_noty)
+    * [_noty2](Plugin_noty2)
     * [_task](Plugin_task)
     * [AutoTools](PluginAutotools)
     * [Check_Port](PluginCheckPort)
