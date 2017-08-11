@@ -51,6 +51,7 @@
     * [TrackLabels](PluginTracklabels)
     * [Traffic](PluginTrafic)
     * [Unpack](PluginUnpack)
+    * [UploadETA](PluginUploadETA)
     * [XMPP](PluginXMPP)
   * 3rd Party Plugins
     * [Autodl-irssi](PluginAutodlirssi)
