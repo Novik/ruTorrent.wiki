@@ -18,7 +18,7 @@ Yes, it needs, but doesn't have. It could be whether web-server user does not ha
  * **Web server can't access settings directory for read/write/execute. ruTorrent can't save own settings.**
  * **Web server can't access torrents directory for read/write/execute. You can't add torrents through ruTorrent.**
 
-This group of errors most likely relate to incorrect ruTorrent installation. Say the achive has been unpacked not under a web-server user account.
+This group of errors most likely relate to incorrect ruTorrent installation. Say the archive has been unpacked not under a web-server user account.
 
  * **Bad link to rTorrent. Check if it is really running. Check $scgi_port and $scgi_host settings in config.php and scgi_port in rTorrent configuration file.**
 
