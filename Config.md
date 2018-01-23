@@ -285,7 +285,7 @@ Otherwise, you have a multiuser configuration. For it
  * You can configure ruTorrent for each user separately. 
 
 For that you should copy corresponding ruTorrent config files to the `conf/users/USERNAME` directory (you must create it manually).
-For example, if you have three users - tom, dick и harry, you should make something like:
+For example, if you have three users - tom, dick and harry, you should make something like:
 ```
 mkdir /var/www/ruTorrent/conf/users/tom
 mkdir /var/www/ruTorrent/conf/users/dick
