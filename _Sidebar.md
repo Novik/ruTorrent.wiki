@@ -68,7 +68,7 @@
     * [FileUpload](https://github.com/nelu/rutorrent-thirdparty-plugins/tree/stable/fileupload)
     * [FileShare](https://github.com/nelu/rutorrent-thirdparty-plugins/tree/stable/fileshare)
     * [for_rsync](https://github.com/InAnimaTe/for_rsync)
-    * [ruTorrent-plugin-sync](https://github.com/ArthurJam/ruTorrent-plugin-sync)
+    * [sync](https://github.com/ArthurJam/ruTorrent-plugin-sync)
     * [rutorrent- multi-user login](https://github.com/katlogic/rutorrent-login)
 * [Usage](Usage)
 * [Versions](Versions)
