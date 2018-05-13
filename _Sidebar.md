@@ -47,6 +47,7 @@
     * [SeedingTime](PluginSeedingtime)
     * [Show Peers Like Wtorrent](PluginShow_peers_like_wtorrent)
     * [Source](PluginSource)
+    * [Spectrogram](PluginSpectrogram)
     * [Theme](PluginTheme)
     * [Throttle](PluginThrottle)
     * [TrackLabels](PluginTracklabels)
