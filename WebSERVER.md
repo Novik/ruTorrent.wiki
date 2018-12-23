@@ -49,6 +49,10 @@ It's very simple to use, just add a directive like:
 ```
 ProxyPass /RPC2 scgi://localhost:5000/
 ```
+or
+```
+ProxyPass /RPC2 scgi:///path/to/unix.socket
+```
 
 ### Lighttpd Specific SCGI Config 
 [Lighttpd](http://www.lighttpd.net) comes with `mod_scgi` built in, but it is normally not configured by default. To enable it add
