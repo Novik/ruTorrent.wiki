@@ -156,4 +156,4 @@ location /RPC2 {
 }
 ```
 
-For more info, see [Nginx Scgi docs](http://wiki.nginx.org/HttpScgiModule)
+For more info, see [Nginx Scgi docs](https://nginx.org/en/docs/http/ngx_http_scgi_module.html)
