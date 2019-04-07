@@ -17,7 +17,7 @@
     * [AutoTools](PluginAutotools)
     * [Check_Port](PluginCheckPort)
     * [Chunks](PluginChunks)
-    * [CloudFlare] (PluginCloudFlare)
+    * [CloudFlare](PluginCloudFlare)
     * [Cookies](PluginCookies)
     * [Cpuload](PluginCpuload)
     * [Create](PluginCreate)
