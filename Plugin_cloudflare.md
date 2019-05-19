@@ -1,4 +1,4 @@
-# Plugin CloudFlare
+# Plugin _cloudflare
 
 ## Description
 

@@ -15,7 +15,7 @@ Three cases are exists:
  1. Remove plugins directory with all its contents. Or
  2. [Mark plugin as not loaded](Config#pluginsini) in the file `conf/plugins.ini`. Or
  3. Mark plugin as not loaded on the ruTorrent interface (check context menu on the tab 'Plugins'). This way may be unavailable for some plugins.
- 
+
 **Attention!** If you select points 1 or 2, don't forget to restart rtorrent after this.
 
 ## Configuration
@@ -57,6 +57,7 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
 ```
 
 ## Currently there are the following plugins:
+ * [_cloudflare](Plugin_cloudflare) - this plugin provides cloudflare scraping for websites protected by the DDOS protection service.
  * [_getdir](Plugin_getdir) - this plugin helps ruTorrent find and render directories.
  * [_noty](Plugin_noty) - this plugin provides the notification functionality for other plugins.
  * [_noty2](Plugin_noty2) - replacement for _noty using the Web Notifications API instead of the jQuery plugin noty.

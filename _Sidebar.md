@@ -10,6 +10,7 @@
   * [ruTorrent](Config)
 * [Plugins](Plugins)
   * Current plugins
+    * [_cloudflare](Plugin_cloudflare)
     * [_getdir](Plugin_getdir)
     * [_noty](Plugin_noty)
     * [_noty2](Plugin_noty2)
@@ -17,7 +18,6 @@
     * [AutoTools](PluginAutotools)
     * [Check_Port](PluginCheckPort)
     * [Chunks](PluginChunks)
-    * [CloudFlare](PluginCloudFlare)
     * [Cookies](PluginCookies)
     * [Cpuload](PluginCpuload)
     * [Create](PluginCreate)

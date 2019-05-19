@@ -1,5 +1,5 @@
 ----
-# Rutorrent Webui 
+# Rutorrent Webui
 ----
   * [Description](Main.fr)
     * [Versions](Versions.fr)
@@ -16,6 +16,7 @@
       * [Depuis les archives](http://code.google.com/p/rutorrent/downloads/list)
     * [Les plugins](Plugins.fr)
       * Détails des plugins
+        * [_cloudflare](Plugin_cloudflare.fr)
         * [_getdir](Plugin_getdir.fr)
         * [Auto Tools](PluginAutotools.fr)
         * [Chunks](PluginChunks.fr)
