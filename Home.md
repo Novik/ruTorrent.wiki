@@ -22,7 +22,7 @@ Other browsers have not been tested yet.
 
 ## Setup and Configuration
 
-For detailed setup and configuration information, see [rtorrent installation](MainInstall), [Web Server Setup](WebSERVER) and [ruTorrent config](Config). Any questions should be asked in the [support forums](http://forums.rutorrent.org). If you have an issue or a bug, [open a ticket](https://github.com/Novik/ruTorrent/issues).
+For detailed setup and configuration information, see [rtorrent installation](MainInstall), [Web Server Setup](WebSERVER) and [ruTorrent config](Config). If you have an issue, a bug or a question, [open a ticket](https://github.com/Novik/ruTorrent/issues).
 
 ## Not implemented
 
