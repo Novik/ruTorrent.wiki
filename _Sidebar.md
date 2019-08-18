@@ -57,6 +57,7 @@
     * [UploadETA](PluginUploadETA)
     * [XMPP](PluginXMPP)
   * 3rd Party Plugins
+    * [Hostname](PluginHostname)
     * [GeoIP2](PluginGeoIP2)
     * [Autodl-irssi](PluginAutodlirssi)
     * [Pause](PluginPause)
