@@ -1,4 +1,4 @@
-# Plugin Instant Search
+# Plugin Hostname
 
 ## Description
 
