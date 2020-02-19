@@ -114,4 +114,4 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
  * [Pause](PluginPause) -- plugin to pause the ui
  * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - ruTorrent for mobile devices
  * [tadd-labels](PluginTaddLabel) - plugin which makes labeling torrents easier
- * [toggle_details_button](https://github.com/Micdu70/plugin-toggle_details_button-ruTorrent) - plugin which adds a toggle details button next to "General" tab
+ * [toggle_details_button](https://github.com/Micdu70/plugin-toggle_details_button-ruTorrent) - plugin which adds a button to toggle details (next to "General" tab)
