@@ -62,6 +62,7 @@
     * [Autodl-irssi](PluginAutodlirssi)
     * [Pause](PluginPause)
     * [tadd-labels](PluginTaddLabel)
+    * [toggle_details_button](https://github.com/Micdu70/plugin-toggle_details_button-ruTorrent)
     * [NFO](PluginNFO)
     * [Chat](PluginChat)
     * [Logoff](PluginLogoff)
