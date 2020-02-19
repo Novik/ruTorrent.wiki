@@ -105,12 +105,13 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
  * [XMPP](PluginXMPP) - send notification through xmpp about finished downloads.
 
 ## 3rd Party Plugins
- * [Autodl-irssi](PluginAutodlirssi) - irc bot for auto downloading.
+ * [Autodl-irssi](PluginAutodlirssi) - irc bot for auto downloading
  * [Chat](PluginChat) - plugin adds a chatbox
  * [HostName](PluginHostname) - plugin which show host column for peers
  * [InstantSearch](PluginInstantSearch) - plugin allows you to search for running torrents, displaying results instantly
  * [Logoff](PluginLogoff) - plugin allows you to switch users or logoff
  * [NFO](PluginNFO)  - plugin for displaying the content of the .nfo file
  * [Pause](PluginPause) -- plugin to pause the ui
- * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - ruTorrent for mobile devices.
+ * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - ruTorrent for mobile devices
  * [tadd-labels](PluginTaddLabel) - plugin which makes labeling torrents easier
+ * [toggle_details_button](https://github.com/Micdu70/plugin-toggle_details_button-ruTorrent) - plugin which adds a toggle details button next to "General" tab
