@@ -55,13 +55,24 @@ ProxyPass /RPC2 scgi:///path/to/unix.socket
 ```
 
 ### Lighttpd Specific SCGI Config 
-[Lighttpd](http://www.lighttpd.net) comes with `mod_scgi` built in, but it is normally not configured by default. To enable it add
+[Lighttpd](http://www.lighttpd.net)
+Please search and install also this packages on your system:
 ```
-server.modules += ( "mod_scgi" )
+php-cgi, php-fpm
 ```
-to your config (or uncomment/add it to the existing server.modules section
-
-add scgi.server as shown below:
+Edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
+1. Make sure that server.modules contains mod_fastcgi and mod_scgi:
+```
+server.modules = (
+        "mod_access",
+        "mod_alias",
+        "mod_compress",
+        "mod_redirect",
+        "mod_fastcgi",
+        "mod_scgi",
+)
+```
+1. Add scgi.server as shown below:
 ```
 scgi.server = (
         "/RPC2" =>
@@ -74,7 +85,6 @@ scgi.server = (
                 )
         )
 ```
-
 For multiple scgi mounts you'd add something like this:
 ```
 scgi.server = (
@@ -114,8 +124,15 @@ scgi.server = (
                 )
 )
 ```
+It's important to note the comma between each section.
 
-it's important to note the comma between each section.
+3. Add fastcgi.server server section:
+```
+fastcgi.server = ( ".php" => ((
+                 "bin-path" => "/usr/bin/php-cgi",
+                 "socket" => "/tmp/php.socket"
+)))
+```
 
 ### Cherokee Specific SCGI Config 
 
