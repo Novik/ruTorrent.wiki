@@ -12,7 +12,7 @@ If this version suits good for you, you can install with:
 
     apt-get install rtorrent
 
-Once installed you can proceed to [configure rtorrent](#rtorrent-setup-and-configuration)
+Once installed you can proceed to [configure rtorrent](#rTorrent-configuration)
 
 ## Long installation
 If you want the latest version of rTorrent, you can compile it by yourself. Only advanced users should do this.
@@ -71,7 +71,7 @@ On a [FreeBSD](http://www.freebsd.org/) system with [Ports](http://www.freebsd.o
 cd /usr/ports/net-p2p/rtorrent/ && make install clean
 ```
 
-## rtorrent Setup and Configuration
+## rTorrent Configuration
 
 rTorrent can be run as any user (or multiple users).  Generally, it's a bad idea to run rtorrent as the root user, so create a unique user, and make sure to add a configuration file (.rtorrent.rc) in the home folder.
 According to [Official rTorrent configuration guide](https://github.com/rakshasa/rtorrent/wiki/CONFIG-Template#using-the-template), proceed in this way:
@@ -89,6 +89,8 @@ system.daemon.set = true
 network.scgi.open_local = (cat,(session.path),rpc.socket)
 execute.nothrow = chmod,770,(cat,(session.path),rpc.socket)
 ```
+
+The rpc socket will be created at ~/rtorrent/.session/rpc.socket
 
 Please note that newer version of rTorrent config file prefer to use rcp socket insted of host and SCGI port. 
 This behaviour is raccomanded because it's easier and safer. If you prefer old behaviour, add this line to your config file:
