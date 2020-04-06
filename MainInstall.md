@@ -74,8 +74,24 @@ cd /usr/ports/net-p2p/rtorrent/ && make install clean
 ## rtorrent Setup and Configuration
 
 rTorrent can be run as any user (or multiple users).  Generally, it's a bad idea to run rtorrent as the root user, so create a unique user, and make sure to add a configuration file (.rtorrent.rc) in the home folder.
-Make sure to enable scgi port with something like this:
+According to [Official rTorrent configuration guide](https://github.com/rakshasa/rtorrent/wiki/CONFIG-Template#using-the-template), proceed in this way:
 
 ```
-scgi_port = 127.0.0.1:5000
+curl -Ls "https://raw.githubusercontent.com/wiki/rakshasa/rtorrent/CONFIG-Template.md" \
+    | sed -ne "/^######/,/^### END/p" \
+    | sed -re "s:/home/USERNAME:$HOME:" >~/.rtorrent.rc
+mkdir -p ~/rtorrent/
+```
+
+Make sure to enable rpc socket, uncomment these lines of .rtorrent.rc
+```
+system.daemon.set = true
+network.scgi.open_local = (cat,(session.path),rpc.socket)
+execute.nothrow = chmod,770,(cat,(session.path),rpc.socket)
+```
+
+Please note that newer version of rTorrent config file prefer to use rcp socket insted of host and SCGI port. 
+This behaviour is raccomanded because it's easier and safer. If you prefer old behaviour, add this line to your config file:
+```
+network.scgi.open_port = 127.0.0.1:5000
 ```
