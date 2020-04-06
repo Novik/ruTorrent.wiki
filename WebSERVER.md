@@ -61,7 +61,7 @@ Please search and install also this packages on your system:
 ```
 php-cgi, php-fpm
 ```
-###RPC SOCKET
+### RPC SOCKET
 If you are using **rpc socket** (Raccomanded), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
 1. Make sure that server.modules contains mod_fastcgi:
 ```
@@ -82,7 +82,7 @@ fastcgi.server = ( ".php" => ((
 ```
 3. **Don't forget** do edit rutorrent config file to enable rpc socket insted rpc host and port.
 
-###RPC host and port
+### RPC host and port
 If you are using **RPC host and port** (Old behaviour), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
 1. Make sure that server.modules contains mod_scgi:
 ```
