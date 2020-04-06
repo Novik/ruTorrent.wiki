@@ -1,52 +1,66 @@
 # rtorrent install
 
-## Introduction
+## Quick installation
 
-Since version 0.7.8 of [rtorrent](http://rakshasa.github.io/rtorrent), most distros have compiled [rtorrent](http://rakshasa.github.io/rtorrent) with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/). If you are using a relatively current distro (e.g. Ubuntu 10.04LTS or newer) installation is as simple as using your package manager.
+Since version 0.7.8 of [rtorrent](http://rakshasa.github.io/rtorrent), most distros have compiled [rtorrent](http://rakshasa.github.io/rtorrent) with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/). If you are using a relatively current distro (e.g. Ubuntu 18.04LTS or newer) installation is as simple as using your package manager.
+It's raccomanded to use the latest version of rTorrent, so you can check your distro version in this way:
+    
+    apt-get update
+    apt-cache show rtorrent | grep Version
 
-    sudo apt-get install rtorrent
+If this version suits good for you, you can install with:
+
+    apt-get install rtorrent
 
 Once installed you can proceed to [configure rtorrent](#rtorrent-setup-and-configuration)
 
-## Dependencies:
+## Long installation
+If you want the latest version of rTorrent, you can compile it by yourself. Only advanced users should do this.
+
+### Dependencies:
  * [gcc](http://gcc.gnu.org/)
  * [ncurses](http://www.gnu.org/software/ncurses/)
  * [libsigc++-2.0](http://libsigc.sourceforge.net/)
  * [libssl](http://www.openssl.org/)
  * [xmlrpc-c](http://xmlrpc-c.sourceforge.net/)
  
-## Installing xmlrpc-c
+### Compile and install xmlrpc-c
 It's recommended that you use a newer version of [xmlrpc-c](http://xmlrpc-c.sourceforge.net/).
-
-For example, the svn version.
+We use the svn stable version in this guide.
 
 ```
-svn co http://svn.code.sf.net/p/xmlrpc-c/code/advanced xmlrpc-c
+svn co http://svn.code.sf.net/p/xmlrpc-c/code/stable xmlrpc-c
 cd xmlrpc-c
 ./configure
 make
 make install
 ```
 
-This installed `xmlrpc-c-config` to `/usr/local/bin/xmlrpc-c-config`
+### Compile and install libtorrent
 
-## fetch and install rtorrent
-
-Now, provided you have the other dependencies for rtorrent installed, you can install libtorrent and rtorrent as follows:
+Now you can compile and install libtorrent as follows:
 
 ```
-wget https://github.com/rakshasa/libtorrent/archive/0.13.6.tar.gz
-wget https://github.com/rakshasa/rtorrent/archive/0.9.6.tar.gz
-tar xzfv 0.13.6.tar.gz
-tar xzfv 0.9.6.tar.gz
-cd libtorrent-0.13.6
+cd ~
+wget http://rtorrent.net/downloads/libtorrent-0.13.8.tar.gz
+tar -zxvf libtorrent-0.13.8.tar.gz
+cd libtorrent-0.13.8
 bash autogen.sh
 ./configure
 make
 make install
-cd ../rtorrent-0.9.6/
+```
+### Compile and install rTorrent
+
+Now you can compile and install rTorrent as follows:
+
+```
+cd ~
+wget http://rtorrent.net/downloads/rtorrent-0.9.8.tar.gz
+tar -zxvf rtorrent-0.9.8.tar.gz
+cd rtorrent-0.9.8
 bash autogen.sh
-./configure --with-xmlrpc-c=/usr/local/bin/xmlrpc-c-config
+./configure --with-xmlrpc-c
 make
 make install
 ```
@@ -59,7 +73,7 @@ cd /usr/ports/net-p2p/rtorrent/ && make install clean
 
 ## rtorrent Setup and Configuration
 
-rtorrent can be run as any user (or multiple users).  Generally, it's a bad idea to run rtorrent as the root user, so create a unique user, and make sure to add a .rtorrent.rc.
+rTorrent can be run as any user (or multiple users).  Generally, it's a bad idea to run rtorrent as the root user, so create a unique user, and make sure to add a configuration file (.rtorrent.rc) in the home folder.
 Make sure to enable scgi port with something like this:
 
 ```
