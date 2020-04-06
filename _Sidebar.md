@@ -3,10 +3,10 @@
 * Installation and configuration
   * [rtorrent](MainInstall)
   * [Web Server](WebSERVER)
-    * [Apache](WebSERVER#apache-specific-scgi-config)
     * [Lighttpd](WebSERVER#lighttpd-specific-scgi-config)
-    * [Cherokee](WebSERVER#cherokee-specific-scgi-config)
+    * [Apache](WebSERVER#apache-specific-scgi-config)
     * [Nginx](WebSERVER#nginx-scgi-notes)
+    * [Cherokee](WebSERVER#cherokee-specific-scgi-config)
   * [ruTorrent](Config)
 * [Plugins](Plugins)
   * Current plugins
