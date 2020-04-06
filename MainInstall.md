@@ -85,7 +85,7 @@ mkdir -p ~/rtorrent/
 
 Make sure to enable rpc socket, uncomment these lines of .rtorrent.rc
 ```
-system.daemon.set = true
+system.daemon.set = false
 network.scgi.open_local = (cat,(session.path),rpc.socket)
 execute.nothrow = chmod,770,(cat,(session.path),rpc.socket)
 ```
@@ -96,4 +96,16 @@ Please note that newer version of rTorrent config file prefer to use rcp socket 
 This behaviour is raccomanded because it's easier and safer. If you prefer old behaviour, add this line to your config file:
 ```
 network.scgi.open_port = 127.0.0.1:5000
+```
+
+## rTorrent usage
+If you have chosen to run rTorrent as an application (system.daemon.set = false), you can simple run the program to see if it works well:
+
+```
+rtorrent
+```
+It's better run rTorrent as a service (system.daemon.set = true).  You can keep running program in background in this way:
+
+```
+daemonize $(which rtorrent)
 ```
