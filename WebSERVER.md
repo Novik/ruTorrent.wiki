@@ -56,6 +56,7 @@ ProxyPass /RPC2 scgi:///path/to/unix.socket
 
 ### Lighttpd Specific SCGI Config 
 [Lighttpd](http://www.lighttpd.net)
+
 Please search and install also this packages on your system:
 ```
 php-cgi, php-fpm
