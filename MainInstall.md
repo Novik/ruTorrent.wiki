@@ -92,14 +92,14 @@ execute.nothrow = chmod,770,(cat,(session.path),rpc.socket)
 
 The rpc socket will be created at ~/rtorrent/.session/rpc.socket
 
-Please note that newer version of rTorrent config file prefer to use rcp socket insted of host and SCGI port. 
-This behaviour is raccomanded because it's easier and safer. If you prefer old behaviour, add this line to your config file:
+Please note that newer version of rTorrent config file prefer to use rpc socket instead of host and SCGI port. 
+This behaviour is recommended because it's easier and safer. If you prefer old behaviour, add this line to your config file:
 ```
 network.scgi.open_port = 127.0.0.1:5000
 ```
 
 ## rTorrent usage
-If you have chosen to run rTorrent as an application (system.daemon.set = false), you can simple run the program to see if it works well:
+If you have chosen to run rTorrent as an application (system.daemon.set = false), you can simply run the program to see if it works well:
 
 ```
 rtorrent
