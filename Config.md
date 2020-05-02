@@ -25,17 +25,24 @@ This file is the probably the most important config file in the ruTorrent base i
 	// configuration parameters
 
 	// for snoopy client
-	@define('HTTP_USER_AGENT', 'Mozilla/5.0 (Windows NT 6.0; WOW64; rv:12.0) Gecko/20100101 Firefox/12.0', true);
+	@define('HTTP_USER_AGENT', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.87 Safari/537.36', true);
 	@define('HTTP_TIME_OUT', 30, true);	// in seconds
 	@define('HTTP_USE_GZIP', true, true);
 	$httpIP = null;				// IP string. Or null for any.
+	$httpProxy = array
+	(
+		'use' 	=> false,
+		'proto'	=> 'http',		// 'http' or 'https'
+		'host'	=> 'PROXY_HOST_HERE',
+		'port'	=> 3128
+	);
 
 	@define('RPC_TIME_OUT', 5, true);	// in seconds
 
 	@define('LOG_RPC_CALLS', false, true);
 	@define('LOG_RPC_FAULTS', true, true);
 
-	// for php	
+	// for php
 	@define('PHP_USE_GZIP', false, true);
 	@define('PHP_GZIP_LEVEL', 2, true);
 
@@ -71,7 +78,7 @@ This file is the probably the most important config file in the ruTorrent base i
 	);
 
 	$localhosts = array( 			// list of local interfaces
-		"127.0.0.1", 
+		"127.0.0.1",
 		"localhost",
 	);
 
@@ -81,6 +88,10 @@ This file is the probably the most important config file in the ruTorrent base i
 						// For example, if Webserver and rtorrent users are in the same group then the value may be 0770.
 
 	$tempDirectory = null;			// Temp directory. Absolute path with trail slash. If null, then autodetect will be used.
+
+	$canUseXSendFile = false;		// If true then use X-Sendfile feature if it exist
+
+	$locale = "UTF8";
 
 ```
 
@@ -121,7 +132,7 @@ If true, allows for single user style configuration, even with webauth.
 * `@define('PHP_USE_GZIP', false, true);`
 
 This option enables or disables usage of the external gzip binary. If changed from false to true - all php generated pages > 2K will be gzipped by the external 'gzip' binary. This
- 1. Decreases trafic (bandwidth)
+ 1. Decreases traffic (bandwidth)
  2. Increases server load (cpu time and memory use)
  3. Can't be used if php is already being compressed (for example, if zlib.output_compression is on)
 
@@ -175,8 +186,9 @@ and select first applicable directory from this list.
 File is intended for limitation an users access to specific settings of ruTorrent. This is a simple ini file.
 
 ```
+;; 1
 ;; ruTorrent permissions.
-;; By default all flags is assumed as "yes".
+;; All flags are assumed to be yes by default.
 
 [settings]
 showDownloadsPage = yes
@@ -193,6 +205,10 @@ canChangeDLRate = yes
 
 [dialogs]
 canChangeTorrentProperties = yes
+canAddTorrentsWithoutPath = yes
+canAddTorrentsWithoutStarting = yes
+canAddTorrentsWithResume = yes
+canAddTorrentsWithRandomizeHash = yes
 ```
 
 These options are pretty self explanatory. 
