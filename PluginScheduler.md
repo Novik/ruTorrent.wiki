@@ -21,6 +21,6 @@ To avoid this, a special string should be added to the rtorrent configuration fi
 ## Additional plugin adjustment
 
 Should be done in the file `plugins/scheduler/conf.php`.
- * `SCH_DEF_DL` - the constant defiles DL speed limit which is used in the Unlimited mode. Default - a VeryBigNumber.
- * `SCH_DEF_UL` - the constant defiles UL speed limit which is used in the Unlimited mode. Default - a VeryBigNumber.
+ * `SCH_DEF_DL` - the constant defines DL speed limit which is used in the Unlimited mode. Default - a VeryBigNumber.
+ * `SCH_DEF_UL` - the constant defines UL speed limit which is used in the Unlimited mode. Default - a VeryBigNumber.
  * `$updateInterval` - the variable sets the time interval between calls of the script by rtorrent scheduler (in minutes). Default - 1 hour.
