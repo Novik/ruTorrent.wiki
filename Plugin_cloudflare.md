@@ -10,3 +10,5 @@ It requires python and the module [cloudscraper](https://github.com/VeNoMouS/clo
 3. You must set environment variable ```PYTHONPATH``` for your web-server to the correct value.
 
 Technically the module will pass the challenge of the cloudflare protection and output 2 cookies. The cookies are added to the session to reach the page correctly.
+
+The challenge might ask for a recaptcha challenge. If you have subscription in any of the supported 3rd party, you can activate the scraping by filling the details in the plugin's conf.php. This recaptcha requires another python module: python_anticaptcha
