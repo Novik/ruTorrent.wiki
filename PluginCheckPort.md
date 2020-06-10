@@ -10,5 +10,5 @@ When right-clicking on the indicator > "Check Port Status", you can check the po
 
 ## NOTES
 
- * By default, this plugins uses [yougetsignal](https://www.yougetsignal.com/tools/open-ports/) website to check the port status. You can change this in the plugin "conf.php" file.
- * For rtorrent version less than 0.8.9, it's impossible to find out which port is actually used from a port range configuration, via the API. So the very first port is checked.
+ * By default, this plugin uses [yougetsignal](https://www.yougetsignal.com/tools/open-ports/) website to check the port status. You can change this in the "conf.php" plugin's file.
+ * For rtorrent version less than 0.8.9, it's impossible to find out via the API which port is actually used from a port range configuration ; the very first port is checked.
