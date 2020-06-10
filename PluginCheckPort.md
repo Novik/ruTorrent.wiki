@@ -6,7 +6,7 @@ This plugin adds an incoming port status indicator to the bottom bar.
 
 ![](images/PluginCheck_Port/check_port.png)
 
-Right-clicking on the indicator > "Check Port Status", you can check the port status again.
+When right-clicking on the indicator > "Check Port Status", you can check the port status again.
 
 ## NOTES
 
