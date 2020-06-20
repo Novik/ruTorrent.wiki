@@ -3,7 +3,7 @@
 ## Basic points 
 
   * ruTorrent is written in javascript and php, so your webserver must be setup for php.
-  * php requires mbstring exthension (not enabled by default in php).
+  * php requires mbstring extension (not enabled by default in php).
   * ruTorrent communicates with rtorrent via an SCGI gateway. For this you need:
     * Webserver with `mod_scgi` or something equivalent. Or
     * [RPC Plugin](PluginRPC) or
