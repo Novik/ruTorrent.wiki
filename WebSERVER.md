@@ -20,7 +20,7 @@ _*Also, a note on authentication.  If you are password protecting your ruTorrent
 [Lighttpd](http://www.lighttpd.net) is a very light and simple webserver and require only a very rapid configuration.
 
 ### RPC SOCKET
-If you are using **rpc socket** (Raccomanded), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
+If you are using **rpc socket** (Reccomended), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
 1. Please search and install also this packages on your system:
 ```
 php-cgi, php-fpm
