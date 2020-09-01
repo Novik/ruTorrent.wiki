@@ -3,7 +3,7 @@
 ## Quick installation
 
 Since version 0.7.8 of [rtorrent](http://rakshasa.github.io/rtorrent), most distros have compiled [rtorrent](http://rakshasa.github.io/rtorrent) with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/). If you are using a relatively current distro (e.g. Ubuntu 18.04LTS or newer) installation is as simple as using your package manager.
-It's raccomanded to use the latest version of rTorrent, so you can check your distro version in this way:
+It's recommended to use the latest version of rTorrent, so you can check your distro version in this way:
     
     apt-get update
     apt-cache show rtorrent | grep Version
