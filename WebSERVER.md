@@ -2,8 +2,8 @@
 
 ## Basic points 
 
-  * ruTorrent is written in javascript and php, so your webserver must be setup for php.
-  * php requires mbstring extension (not enabled by default in php).
+  * ruTorrent is written in JavaScript and PHP, so your webserver must be setup for PHP.
+  * PHP requires mbstring extension (not enabled by default in PHP).
   * ruTorrent communicates with rtorrent via an SCGI gateway. For this you need:
     * Webserver with `mod_scgi` or something equivalent. Or
     * [RPC Plugin](PluginRPC) or
@@ -160,7 +160,7 @@ Then select the rtorrent wizard, and set it accordingly, as shown here:
 
 ![](https://github.com/Novik/ruTorrent/wiki/images/cherokeescgi3.png)
 
-(_note:  you add php to cherokee in almost the exact same way, except instead of "misc/rtorrent" select "languages/php"_).
+(_note:  you add PHP to cherokee in almost the exact same way, except instead of "misc/rtorrent" select "languages/php"_).
 
 If you don't use cherokee admin, it might look something like this:
 
