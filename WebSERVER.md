@@ -12,15 +12,15 @@
 
 ## SCGI setup 
 
-Most webservers have some sort of scgi module.  For lowest server load, it's best to use a scgi module.  For lowest bandwidth clients, however, it's best to use [HTTPRPC Plugin](PluginHTTPRPC) (this is not an option for very slow computers, or embedded systems).
+Most webservers have some sort of SCGI module.  For lowest server load, it's best to use a SCGI module.  For lowest bandwidth clients, however, it's best to use [HTTPRPC Plugin](PluginHTTPRPC) (this is not an option for very slow computers, or embedded systems).
 
-_*Also, a note on authentication.  If you are password protecting your ruTorrent directory, make sure to set your scgi mountpoint under that directory, or provide authentication for it as well.*_
+_*Also, a note on authentication.  If you are password protecting your ruTorrent directory, make sure to set your SCGI mount point under that directory, or provide authentication for it as well.*_
 
 ## Lighttpd Specific SCGI Config 
 [Lighttpd](http://www.lighttpd.net) is a very light and simple webserver and require only a very rapid configuration.
 
 ### RPC SOCKET
-If you are using **rpc socket** (Reccomended), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
+If you are using **rpc socket** (Recommended), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
 1. Please search and install also this packages on your system:
 ```
 php-cgi, php-fpm
@@ -42,10 +42,10 @@ fastcgi.server = ( ".php" => ((
                  "socket" => "/tmp/php.socket"
 )))
 ```
-4. **Don't forget** do edit rutorrent config file to enable rpc socket insted rpc host and port.
+4. **Don't forget** do edit ruTorrent config file to enable rpc socket insted rpc host and port.
 
 ### RPC host and port
-If you are using **RPC host and port** (Old behaviour), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
+If you are using **RPC host and port** (Old behavior), edit lighttpd.conf (Usually in /etc/lighttpd/lighttpd.conf) in this way.
 1. Make sure that server.modules contains mod_scgi:
 ```
 server.modules = (
@@ -69,7 +69,7 @@ scgi.server = (
                 )
         )
 ```
-For multiple scgi mounts you'd add something like this:
+For multiple SCGI mounts, you'd add something like this:  
 ```
 scgi.server = (
                 "/RPC1"=>
@@ -112,21 +112,21 @@ It's important to note the comma between each section.
 
 ## Apache Specific SCGI Config 
 
-Apache doesn't come with `mod_scgi`, you need to install it. This is different for each distro, for ubuntu/debian it is:
+Apache doesn't come with `mod_scgi`, you need to install it. This is different for each distro, for Ubuntu/Debian it is:
 
 ```
 apt-get install libapache2-mod-scgi
 ```
 
-for freebsd, 
+for FreeBSD, 
 
 ```
 cd /usr/ports/www/mod_scgi && make install clean
 ```
 
-(some distros require you to enable this module manually, consult your distro for specific information about loading apache modules).
+(some distros require you to enable this module manually, consult your distro for specific information about loading Apache modules).
 
-Once you have `mod_scgi` installed and loaded, adding scgi mounts is almost trival.
+Once you have `mod_scgi` installed and loaded, adding SCGI mounts is almost trivial.
 
 add something like this for each mount:
 
@@ -136,7 +136,7 @@ SCGIMount /RPC2 127.0.0.1:5000
 
 ### Mod Proxy SCGI 
 
-Recently, i have found this module.  In some situations this might be a better fit _(though i have no idea of the performance differences between `mod_scgi` and `mod_proxy_scgi`)_  On OpenSolaris, for instance, there is no `mod_scgi` package, but `mod_proxy_scgi` comes with the default apache config.
+Recently, I have found this module.  In some situations this might be a better fit _(though i have no idea of the performance differences between `mod_scgi` and `mod_proxy_scgi`)_  On OpenSolaris, for instance, there is no `mod_scgi` package, but `mod_proxy_scgi` comes with the default Apache config.
 
 It's very simple to use, just add a directive like:
 ```
@@ -148,7 +148,7 @@ ProxyPass /RPC2 scgi:///path/to/unix.socket
 ```
 ## Cherokee Specific SCGI Config 
 
-Cherokee makes everything really easy if you use [cherokee-admin](http://cherokee-project.com/doc/other_bundle_cherokee-admin.html). To add an scgi mount in cherokee, simply select your virtual server (the default server is fine, or you could create one specifically for ruTorrent), select the "behavior" tab as show in this screenshot:
+Cherokee makes everything really easy if you use [cherokee-admin](http://cherokee-project.com/doc/other_bundle_cherokee-admin.html). To add an SCGI mount in cherokee, simply select your virtual server (the default server is fine, or you could create one specifically for ruTorrent), select the "behavior" tab as show in this screenshot:
 
 ![](https://github.com/Novik/ruTorrent/wiki/images/cherokeescgi1.png)
 
@@ -176,7 +176,7 @@ vserver!20!rule!500!match!request = ^/RPC1
 
 ## Nginx SCGI notes 
 
-Nginx  0.8.42 and newer has a scgi module.  It's enabled by default when you build nginx.  It's config options are fairly simple.
+Nginx  0.8.42 and newer has a SCGI module.  It's enabled by default when you build nginx.  It's config options are fairly simple.
 
 ```
 location /RPC2 {
@@ -185,4 +185,4 @@ location /RPC2 {
 }
 ```
 
-For more info, see [Nginx Scgi docs](https://nginx.org/en/docs/http/ngx_http_scgi_module.html)
+For more info, see [Nginx SCGI docs](https://nginx.org/en/docs/http/ngx_http_scgi_module.html)
