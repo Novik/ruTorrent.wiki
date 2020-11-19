@@ -8,7 +8,7 @@ If you install this plugin, you do not need to use `mod_scgi` or [the RPC Plugin
 *Note: This plugin requires a faster server, and is not recommended for embedded systems, like a router or slow computer.*
 
 It simplifies system setup and adds a layer of security. (There is no `/RPC2` mount point exposed with this plugins. 
-*(This does not mean you can remove the `$XMLRPCMountPoint` entry from your `ruTorrent/conf/config.php` file.)*
+*(This does not mean you can remove the `$XMLRPCMountPoint` entry from your `ruTorrent/conf/config.php` file.)*)
 
 On the otherhand, because this plugin implements the scgi function in php, it does add additional load (in comparison to `mod_scgi`)
 
