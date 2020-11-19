@@ -13,7 +13,7 @@ The base install comes with 3 config files:
   * `access.ini`
   * `plugins.ini`
 
-Plugins may have his own configuration files, in common case, this is a file `conf.php` inside plugins directory.
+Plugins may have their own configuration files, in common case, this is a file `conf.php` inside plugins directory.
 
 ### config.php
 
