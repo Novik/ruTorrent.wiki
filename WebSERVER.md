@@ -144,7 +144,7 @@ ProxyPass /RPC2 scgi://localhost:5000/
 ```
 or
 ```
-ProxyPass /RPC2 scgi:///path/to/unix.socket
+ProxyPass /RPC2 unix:/path/to/unix.socket|scgi://127.0.0.1
 ```
 ## Cherokee Specific SCGI Config 
 
