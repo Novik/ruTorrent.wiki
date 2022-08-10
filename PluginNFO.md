@@ -12,6 +12,9 @@ Download from [here](https://github.com/AceP1983/ruTorrent-plugins) using Subver
 cd /var/www/ruTorrent/plugins/
 svn checkout https://github.com/AceP1983/ruTorrent-plugins/trunk/nfo
 ```
+Plugin for ruTorrent 4.0
+
+https://github.com/DarioRugani/ruTorrent-nfo
 
 ## Usages
 
