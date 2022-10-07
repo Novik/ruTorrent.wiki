@@ -168,12 +168,12 @@ Path to the directory for users data.
 
  * `$profileMask = 0777;`
 
-Access mask for creation of users files and directories. Both rtorrent and web server users must have access for reading/writing to these files. 
-As result, if, for example, these users have a same primary group, the this parameter should be changed to 0770.
+Access mask for creation of user's files and directories. Both rtorrent and web server users must have access for reading/writing to these files. 
+As result, if, for example, these users have the same primary group, this parameter should be changed to 0770.
 
  * `$tempDirectory = null;`
 
-The directory for creation of temporal files. This directory must be accessible for reading/writing/execution for both rtorrent and web server users. 
+The directory for creation of temporary files. This directory must be accessible for reading/writing/execution for both rtorrent and web server users. 
 By default ruTorrent will check
    1. `upload_tmp_dir` from php.ini
    2. result of php function `sys_get_temp_dir`
@@ -183,7 +183,7 @@ and select first applicable directory from this list.
 
 ### access.ini
 
-File is intended for limitation an users access to specific settings of ruTorrent. This is a simple ini file.
+File is intended for limiting a user's access to specific settings of ruTorrent. This is a simple ini file.
 
 ```
 ;; 1
@@ -247,7 +247,7 @@ canChangeCategory = yes
 canBeShutdowned = yes
 ```
 
-Every section in this file (exclude section 'default') corresponds to concrete plugin. If section with a plugins name is absent, then section 'default' will be used.
+Every section in this file (exclude section 'default') corresponds to a concrete plugin. If section with a plugins name is absent, then the section 'default' will be used.
 
  * `enabled` - whether the plugin will be used generally. Available values - yes, no, user-defined. The last means that the decision on loading / not to loading of a plugin is accepted by the user and is available from the ruTorrent interface (see the shortcut menu on the Plugins tab).
  * `canChangeToolbar` - whether the plugin can change contents of the main toolbar.
@@ -282,18 +282,18 @@ As result, plugin [RPC](PluginRPC) will not be loaded, and for plugin [Unpack](P
 ### Authentication
 
 Authentication -  Currently ruTorrent does not have any sort of authentication. For authentication, use whatever your webserver supports. 
-You must protect root directory of ruTorrent and, if you doesn't use plugins [RPC](PluginRPC) or [HTTPRPC](PluginHTTPRPC), then XMLRPC mount point (by default `/RPC2`).
+You must protect root directory of ruTorrent and, if you don't use plugins [RPC](PluginRPC) or [HTTPRPC](PluginHTTPRPC), then XMLRPC mount point (by default `/RPC2`).
 Authentication of both parts must have a same realm (or you can simply move XMLRPC mount point inside ruTorrent directory and protect only one part).
-If you have authentication, then you can configure ruTorrent for work with several users.
+If you have authentication, then you can configure ruTorrent to work with several users.
 
-*Note: Every user should have a his own rtorrent instance. Otherwise some plugins will not work.*
+*Note: Every user should have a their own rtorrent instance. Otherwise some plugins will not work.*
 
 ### Multiuser and singleuser configuration
 
-If you doesn't use authentication, or [turned off](#others) multiuser configuration manually, then 
+If you don't use authentication, or [turned off](#others) multiuser configuration manually, then 
 
  * All users data will be stored inside `share/settings` directory.
- * All ruTorrent configuration will be readed from `ruTorrent/conf` directory. 
+ * All ruTorrent configuration will be read from `ruTorrent/conf` directory. 
 
 Otherwise, you have a multiuser configuration. For it
 
@@ -314,4 +314,4 @@ After that don't forget to edit files `config.php`, `access.ini` and `plugins.in
 
 *Note: In any case ruTorrent will load main file `conf/config.php`. And only after that - users config file. As result, users config file may contain only difference from the main config file. This technique is not applicable to the files `access.ini` and `plugins.ini`.*
 
-Some plugins may have his own configuration files, and you also [can configure](Plugins#configuration) its separately for each user.
+Some plugins may have their own configuration files, and you also [can configure](Plugins#configuration) them separately for each user.
