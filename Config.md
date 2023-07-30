@@ -99,7 +99,7 @@ This file is the probably the most important config file in the ruTorrent base i
 
  * `$scgi_host = "127.0.0.1";`
 
-SCGI Host - This will almost always be 127.0.0.1 (unless using unix based socket, in which case it would be something like `$scgi_host = "unix:///tmp/rpc.socket";`)
+SCGI Host - This will almost always be 127.0.0.1 (unless using unix based socket, in which case it would be something like `$scgi_host = "unix:///tmp/rpc.socket";`). If you use IPv6, remember to put the IP between square brackets, i.e. `[::1]`.
 
  * `$scgi_port = 5000;`
 
