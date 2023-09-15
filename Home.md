@@ -6,19 +6,25 @@ ruTorrent is a web frontend for [rtorrent](http://rakshasa.github.io/rtorrent) d
 
 The original version of ruTorrent was based on an older version of µTorrent Webui but has been completely rewritten as of 3.0.
 
-## Requirements
+## Minimum Requirements
 
  * [rtorrent](http://rakshasa.github.io/rtorrent) 0.8.2 or later, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rtorrent official site](http://rakshasa.github.io/rtorrent).
- * Web-server with [PHP 5](http://php.net/)
+ * Web-server with [PHP 7.4](http://php.net/)
+   * PHP Extensions: php-mbstring (including but not limited to)
  * Browser as a local client:
-   * IE 7.0 - 11.0, Firefox 2.x - 31.x - for optimal compatibility.
-   * IE 6.0 - not supported.
+   * Firefox 2.x - 31.x - for optimal compatibility.
+   * All versions of Internet Explorer - not supported.
    * Konqueror 3.5.9 - OK, except charts on tabs Speed and Traffic.
    * Opera 9.x/10.x - works fine.
    * Safari 3.x - works, but pictures may not be displayed when https-protocol is used. Probably this is a browser issue. Try to adjust a server not to make keep-alive connections.
    * Google Chrome 4.1.249.1045 - the same as Safari.
 
-Other browsers have not been tested yet.
+## Recommended Requirements
+ * [rtorrent](http://rakshasa.github.io/rtorrent) 0.9.8, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rtorrent official site](http://rakshasa.github.io/rtorrent).
+ * Web-server with [PHP 8.1 or 8.2](http://php.net/)
+   * PHP Extensions: php-mbstring, php-dom (including but not limited to)
+ * Browser as a local client
+   * Latest version of Firefox, Google Chrome, Safari, Opera, Microsoft Edge etc.
 
 ## Setup and Configuration
 
