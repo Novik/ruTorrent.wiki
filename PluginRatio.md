@@ -28,3 +28,6 @@ To avoid this, some special strings should be added to the rtorrent configuratio
 
 Should be done in the file `plugins/ratio/conf.php`.
  * `MAX_RATIO` - the constant defines maximum number of groups. You can change this value to bigger as well as to lesser.
+
+## Additional plugin for work
+Plugin seedingtime needed for time ratio
