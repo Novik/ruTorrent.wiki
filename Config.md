@@ -162,7 +162,7 @@ $pathToExternals = array(
 ```
 This should be pretty self explanatory.  Set each option with the proper binary path.
 
- * `$profilePath = ../../share`;
+ * `$profilePath = "../../share"`;
 
 Path to the directory for users data. 
 
