@@ -82,7 +82,7 @@ This file is the probably the most important config file in the ruTorrent base i
 		"localhost",
 	);
 
-	$profilePath = '../share';		// Path to user profiles
+	$profilePath = '../../share';		// Path to user profiles
 	$profileMask = 0777;			// Mask for files and directory creation in user profiles.
 						// Both Webserver and rtorrent users must have read-write access to it.
 						// For example, if Webserver and rtorrent users are in the same group then the value may be 0770.
@@ -162,7 +162,7 @@ $pathToExternals = array(
 ```
 This should be pretty self explanatory.  Set each option with the proper binary path.
 
- * `$profilePath = '../share';`
+ * `$profilePath = '../../share';
 
 Path to the directory for users data. 
 
