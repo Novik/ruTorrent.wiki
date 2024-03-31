@@ -10,7 +10,7 @@ The original version of ruTorrent was based on an older version of µTorrent Web
 
  * [rtorrent](http://rakshasa.github.io/rtorrent) 0.8.2 or later, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rtorrent official site](http://rakshasa.github.io/rtorrent).
  * Web-server with [PHP 7.4](http://php.net/)
-   * PHP Extensions: php-mbstring (including but not limited to)
+   * PHP Extensions: php-mbstring, php-dom, php-libxml (including but not limited to)
  * Browser as a local client:
    * Firefox 2.x - 31.x - for optimal compatibility.
    * All versions of Internet Explorer - not supported.
@@ -22,7 +22,7 @@ The original version of ruTorrent was based on an older version of µTorrent Web
 ## Recommended Requirements
  * [rtorrent](http://rakshasa.github.io/rtorrent) 0.9.8, compiled with [xmlrpc-c](http://xmlrpc-c.sourceforge.net/) support. If you don't know where to get it for your system, you are suggested to visit [rtorrent official site](http://rakshasa.github.io/rtorrent).
  * Web-server with [PHP 8.1 or 8.2](http://php.net/)
-   * PHP Extensions: php-mbstring, php-dom (including but not limited to)
+   * PHP Extensions: php-mbstring, php-dom, php-libxml (including but not limited to)
  * Browser as a local client
    * Latest version of Firefox, Google Chrome, Safari, Opera, Microsoft Edge etc.
 
