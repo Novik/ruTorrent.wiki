@@ -24,6 +24,7 @@
     * [Data](PluginData)
     * [DataDir](PluginDataDir)
     * [Diskspace](PluginDiskspace)
+    * [Dump](PluginDump)
     * [Edit](PluginEdit)
     * [Erasedata](PluginErasedata)
     * [ExtRatio](PluginExtRatio)
