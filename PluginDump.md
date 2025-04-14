@@ -9,4 +9,4 @@ This plugin is intended to display all information about .torrent file (all file
 
 ## External program
 
-This plugin uses external console program to dump the content of .torrent file. [dumptorrent](https://github.com/TheGoblinHero/dumptorrent) is the recommended program. But you can use any alternative instead. Program path and additional arguments (if needed) are configurable via conf.php.
+This plugin uses external console program to dump the content of .torrent file. [dumptorrent](https://github.com/tomcdj71/dumptorrent) is the recommended program. But you can use any alternative instead. Program path and additional arguments (if needed) are configurable via conf.php.
