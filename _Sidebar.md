@@ -38,6 +38,7 @@
     * [LoginMgr](PluginLoginMgr)
     * [LookAt](PluginLookAt)
     * [Mediainfo](PluginMediainfo)
+    * [Mobile](PluginMobile)
     * [Ratio](PluginRatio)
     * [Retrackers](PluginRetrackers)
     * [RPC](PluginRPC)

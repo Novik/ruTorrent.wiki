@@ -84,6 +84,7 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
  * [LoginMgr](PluginLoginMgr) - this plugin is used for sites where cookies fail, to help support [RSS](PluginRSS) and [ExtSearch](PluginExtsearch)
  * [LookAt](PluginLookAt) - allows to search for torrent name in external sources.
  * [Mediainfo](PluginMediainfo) - this plugin is intended to display media file information.
+ * [Mobile](PluginMobile) - This plugin provides a mobile version of ruTorrent.
  * [Ratio](PluginRatio) - allows to set different ratio limitations for groups of torrents.
  * [Retrackers](PluginRetrackers) - automatically adds defined re-trackers for newly added torrents.
  * [RPC](PluginRPC) - a plugin for linking rtorrent and a web server. (Replacement for mod_scgi).
