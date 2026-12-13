@@ -108,11 +108,20 @@ execute = {sh,-c,/usr/bin/php /var/www/ruTorrent/php/initplugins.php tom &}
 ## 3rd Party Plugins
  * [Autodl-irssi](PluginAutodlirssi) - irc bot for auto downloading
  * [Chat](PluginChat) - plugin adds a chatbox
+ * [GeoIP2](PluginGeoIP2) - shows country name and flag for connected peers, using the GeoIP2 databases
  * [HostName](PluginHostname) - plugin which show host column for peers
  * [InstantSearch](PluginInstantSearch) - plugin allows you to search for running torrents, displaying results instantly
  * [Logoff](PluginLogoff) - plugin allows you to switch users or logoff
  * [NFO](PluginNFO)  - plugin for displaying the content of the .nfo file
- * [Pause](PluginPause) -- plugin to pause the ui
- * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - ruTorrent for mobile devices
+ * [Pause](PluginPause) - plugin to pause the ui
+ * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile) - ruTorrent for mobile devices (archived)
  * [tadd-labels](PluginTaddLabel) - plugin which makes labeling torrents easier
- * [toggle_details_button](https://github.com/Micdu70/plugin-toggle_details_button-ruTorrent) - plugin which adds a button to toggle details (next to "General" tab)
+ * [toggle_details_button](https://github.com/Micdu70/plugin-toggle_details_button-ruTorrent) - plugin which adds a button to toggle details (next to "General" tab) (archived)
+ * [File Manager](https://github.com/nelu/rutorrent-filemanager) - shell file management from the web UI
+ * [MediaStream](https://github.com/nelu/rutorrent-filemanager-media) - media features for the File Manager plugin
+ * [FileUpload](https://github.com/nelu/rutorrent-thirdparty-plugins/tree/stable/fileupload) - upload files from the web UI
+ * [FileShare](https://github.com/nelu/rutorrent-filemanager-share) - file sharing for the File Manager plugin
+ * [for_rsync](https://github.com/InAnimaTe/for_rsync) - adds a menu entry to symlink a torrent's data into another directory
+ * [sync](https://github.com/ArthurJam/ruTorrent-plugin-sync) - synchronize files remotely from the web UI
+ * [rutorrent multi-user login](https://github.com/katlogic/rutorrent-login) - HTTP cookie based login for multi-user setups
+ * [TagShift](https://github.com/sh4rkt3ch/TagShift) - rule-based labelling, moving and linking of torrents by tags, with a built-in scheduler
